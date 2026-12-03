@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:31:51.317Z",
+  "updatedAt": "2026-12-03T04:40:41.666Z",
   "dates": [
     "2026-11-30",
     "2026-12-01",
@@ -677,12 +677,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:51.621Z"
+        "fetchedAt": "2026-12-03T04:40:42.010Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:53.302Z"
+        "fetchedAt": "2026-12-03T04:40:44.147Z"
       },
       "taide-tiede": {
         "success": true,
@@ -1012,7 +1012,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:58.190Z"
+        "fetchedAt": "2026-12-03T04:40:53.162Z"
       },
       "syke": {
         "success": true,
@@ -1219,7 +1219,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:00.387Z"
+        "fetchedAt": "2026-12-03T04:40:54.992Z"
       },
       "belvedere": {
         "success": true,
@@ -1275,7 +1275,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:01.027Z"
+        "fetchedAt": "2026-12-03T04:40:56.536Z"
       },
       "tilia": {
         "success": true,
@@ -1359,7 +1359,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.133Z"
+        "fetchedAt": "2026-12-03T04:40:58.446Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -1469,7 +1469,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.578Z"
+        "fetchedAt": "2026-12-03T04:40:59.798Z"
       },
       "piato": {
         "success": true,
@@ -1588,7 +1588,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.218Z"
+        "fetchedAt": "2026-12-03T04:41:00.592Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -1800,7 +1800,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.546Z"
+        "fetchedAt": "2026-12-03T04:41:01.067Z"
       },
       "ylisto": {
         "success": true,
@@ -1914,7 +1914,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.145Z"
+        "fetchedAt": "2026-12-03T04:41:03.990Z"
       },
       "kvarkki": {
         "success": true,
@@ -1962,7 +1962,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.671Z"
+        "fetchedAt": "2026-12-03T04:41:05.288Z"
       },
       "salvia": {
         "success": true,
@@ -2066,7 +2066,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:06.095Z"
+        "fetchedAt": "2026-12-03T04:41:05.969Z"
       },
       "anna-kangas": {
         "success": true,
@@ -2077,42 +2077,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Mureaa kananpoikaa curry-kookoskastikkeessa",
+                "name": "Juustoista broilerikeittoa",
                 "diets": [
                   "G",
-                  "M",
+                  "L",
                   "Mu",
-                  "*",
                   "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Täysjyväriisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "SIS.LUOMUA"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -2122,9 +2106,33 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "TexMex jauhismuru-kasvispelti",
+                "name": "Linssimureketta jouluisilla mausteilla",
                 "diets": [
                   "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Tomaattinen vihannessalsakastike",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
                   "Mu",
                   "VEG",
                   "*"
@@ -2136,17 +2144,61 @@
             ],
             "diets": [
               "G",
-              "Mu",
               "VEG",
+              "M",
+              "Mu",
               "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
             "isGlutenFree": true,
-            "isLactoseFree": false
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Tomaatti-vuohenjuustokeittoa",
+                "diets": [
+                  "G",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Marinoituja kikherneitä",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "Mu",
+              "SIS.LUOMUA",
+              "L",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:08.039Z"
+        "fetchedAt": "2026-12-03T04:41:08.413Z"
       },
       "uno": {
         "success": true,
@@ -2322,7 +2374,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:11.848Z"
+        "fetchedAt": "2026-12-03T04:41:14.331Z"
       },
       "rentukka": {
         "success": true,
@@ -2525,7 +2577,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:13.109Z"
+        "fetchedAt": "2026-12-03T04:41:15.124Z"
       },
       "jamk-twist": {
         "success": true,
@@ -2536,25 +2588,31 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Meksikolaista kasvispannua",
+                "name": "Luomutofua kookos-currykastikeessa",
                 "diets": [
                   "G",
-                  "KA",
                   "M",
                   "Mu",
-                  "KASVIS",
-                  "VEG"
+                  "VEG",
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "nyhtökaurasta",
-                "diets": [],
+                "name": "Riisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -2569,11 +2627,11 @@
             ],
             "diets": [
               "G",
-              "KA",
               "M",
               "Mu",
-              "KASVIS",
-              "VEG"
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -2586,15 +2644,15 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Muikku-kasviskiusaus",
+                "name": "Savulohikiusausta",
                 "diets": [
                   "G",
                   "L",
-                  "Mu"
+                  "*"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -2610,7 +2668,7 @@
             "diets": [
               "G",
               "L",
-              "Mu",
+              "*",
               "VEG"
             ],
             "isVegetarian": true,
@@ -2624,378 +2682,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
+                "name": "Broilerwokkia",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "VEG"
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "Sitruunariisiä",
+                "name": "Riisiä",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
                   "VEG",
                   "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
-            "title": "MY SOUP",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Tulista tomaattikeittoa",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Kolme valinnaista proteiinia",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-4",
-            "title": "LEIPÄATERIA",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Pitatasku chili-kanatäytteellä",
-                "diets": [
-                  "M"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "M"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": false,
-            "isLactoseFree": true
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:13.806Z"
-      },
-      "jamk-curve": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Meksikolaista kasvispannua",
-                "diets": [
-                  "G",
-                  "KA",
-                  "M",
-                  "Mu",
-                  "KASVIS",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "nyhtökaurasta",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "KA",
-              "M",
-              "Mu",
-              "KASVIS",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Muikku-kasviskiusaus",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "L",
-              "Mu",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-2",
-            "title": "MY CHOICE",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Sitruunariisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
-            "title": "MY SOUP",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Tulista tomaattikeittoa",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:17.349Z"
-      },
-      "jamk-cube": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Vegaanista kasviskiusausta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broileria sweet & sour",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -3026,16 +2732,14 @@
             "isLactoseFree": true
           },
           {
-            "id": "juvenes-pkg-2",
+            "id": "juvenes-pkg-3",
             "title": "MY SOUP",
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Porkkana-basilikakeittoa",
+                "name": "Bataatti-kurpitsakeittoa",
                 "diets": [
                   "G",
-                  "M",
-                  "Mu",
                   "VEG",
                   "*",
                   "SIS.LUOMUA"
@@ -3045,11 +2749,386 @@
                 "isHeart": true
               },
               {
-                "name": "Kaksi valinnaista proteiinia",
+                "name": "Kolme valinnaista proteiinia",
                 "diets": [],
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": false
+          },
+          {
+            "id": "juvenes-pkg-4",
+            "title": "LEIPÄATERIA",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Curry-kanapatonki",
+                "diets": [
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "M"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": false,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:16.395Z"
+      },
+      "jamk-curve": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Kasvis-papukroketteja",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Kurkkuraitaa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "M",
+              "Mu",
+              "VEG",
+              "*"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Broilernakkeja",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Ruskeaa kastiketta",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Meillä tehtyä perunamuusia",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "L",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY CHOICE",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Aasialaista possupataa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "*",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Appelsiini-porkkanasosekeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:24.177Z"
+      },
+      "jamk-cube": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Soija-nuudelivuokaa",
+                "diets": [
+                  "L",
+                  "M",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "M",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Makkarastroganoff",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Kermaista kalakeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
               },
               {
                 "name": "Runsas salaattipöytä",
@@ -3061,14 +3140,12 @@
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
+              "*"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -3098,7 +3175,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:21.297Z"
+        "fetchedAt": "2026-12-03T04:41:31.671Z"
       },
       "fiilu": {
         "success": true,
@@ -3333,7 +3410,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:25.242Z"
+        "fetchedAt": "2026-12-03T04:41:37.774Z"
       }
     },
     "2026-12-01": {
@@ -3429,12 +3506,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:51.621Z"
+        "fetchedAt": "2026-12-03T04:40:42.010Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:54.012Z"
+        "fetchedAt": "2026-12-03T04:40:45.406Z"
       },
       "taide-tiede": {
         "success": true,
@@ -3649,7 +3726,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:58.506Z"
+        "fetchedAt": "2026-12-03T04:40:53.349Z"
       },
       "syke": {
         "success": true,
@@ -3825,7 +3902,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:00.387Z"
+        "fetchedAt": "2026-12-03T04:40:54.992Z"
       },
       "belvedere": {
         "success": true,
@@ -3881,7 +3958,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:01.027Z"
+        "fetchedAt": "2026-12-03T04:40:56.536Z"
       },
       "tilia": {
         "success": true,
@@ -3992,7 +4069,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.133Z"
+        "fetchedAt": "2026-12-03T04:40:58.446Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -4092,7 +4169,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.578Z"
+        "fetchedAt": "2026-12-03T04:40:59.798Z"
       },
       "piato": {
         "success": true,
@@ -4194,7 +4271,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.218Z"
+        "fetchedAt": "2026-12-03T04:41:00.592Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -4377,7 +4454,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.679Z"
+        "fetchedAt": "2026-12-03T04:41:01.260Z"
       },
       "ylisto": {
         "success": true,
@@ -4488,7 +4565,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.145Z"
+        "fetchedAt": "2026-12-03T04:41:03.990Z"
       },
       "kvarkki": {
         "success": true,
@@ -4564,7 +4641,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.671Z"
+        "fetchedAt": "2026-12-03T04:41:05.288Z"
       },
       "salvia": {
         "success": true,
@@ -4683,7 +4760,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:06.269Z"
+        "fetchedAt": "2026-12-03T04:41:06.204Z"
       },
       "anna-kangas": {
         "success": true,
@@ -4694,42 +4771,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Mureaa kananpoikaa curry-kookoskastikkeessa",
+                "name": "Juustoista broilerikeittoa",
                 "diets": [
                   "G",
-                  "M",
+                  "L",
                   "Mu",
-                  "*",
                   "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Täysjyväriisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "SIS.LUOMUA"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -4739,9 +4800,33 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "TexMex jauhismuru-kasvispelti",
+                "name": "Linssimureketta jouluisilla mausteilla",
                 "diets": [
                   "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Tomaattinen vihannessalsakastike",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
                   "Mu",
                   "VEG",
                   "*"
@@ -4753,17 +4838,61 @@
             ],
             "diets": [
               "G",
-              "Mu",
               "VEG",
+              "M",
+              "Mu",
               "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
             "isGlutenFree": true,
-            "isLactoseFree": false
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Tomaatti-vuohenjuustokeittoa",
+                "diets": [
+                  "G",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Marinoituja kikherneitä",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "Mu",
+              "SIS.LUOMUA",
+              "L",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:08.660Z"
+        "fetchedAt": "2026-12-03T04:41:09.373Z"
       },
       "uno": {
         "success": true,
@@ -4879,7 +5008,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:11.848Z"
+        "fetchedAt": "2026-12-03T04:41:14.331Z"
       },
       "rentukka": {
         "success": true,
@@ -5098,7 +5227,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:13.109Z"
+        "fetchedAt": "2026-12-03T04:41:15.124Z"
       },
       "jamk-twist": {
         "success": true,
@@ -5109,25 +5238,31 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Meksikolaista kasvispannua",
+                "name": "Luomutofua kookos-currykastikeessa",
                 "diets": [
                   "G",
-                  "KA",
                   "M",
                   "Mu",
-                  "KASVIS",
-                  "VEG"
+                  "VEG",
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "nyhtökaurasta",
-                "diets": [],
+                "name": "Riisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -5142,11 +5277,11 @@
             ],
             "diets": [
               "G",
-              "KA",
               "M",
               "Mu",
-              "KASVIS",
-              "VEG"
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -5159,15 +5294,15 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Muikku-kasviskiusaus",
+                "name": "Savulohikiusausta",
                 "diets": [
                   "G",
                   "L",
-                  "Mu"
+                  "*"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -5183,7 +5318,7 @@
             "diets": [
               "G",
               "L",
-              "Mu",
+              "*",
               "VEG"
             ],
             "isVegetarian": true,
@@ -5197,378 +5332,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
+                "name": "Broilerwokkia",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "VEG"
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "Sitruunariisiä",
+                "name": "Riisiä",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
                   "VEG",
                   "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
-            "title": "MY SOUP",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Tulista tomaattikeittoa",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Kolme valinnaista proteiinia",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-4",
-            "title": "LEIPÄATERIA",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Pitatasku chili-kanatäytteellä",
-                "diets": [
-                  "M"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "M"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": false,
-            "isLactoseFree": true
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:14.321Z"
-      },
-      "jamk-curve": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Meksikolaista kasvispannua",
-                "diets": [
-                  "G",
-                  "KA",
-                  "M",
-                  "Mu",
-                  "KASVIS",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "nyhtökaurasta",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "KA",
-              "M",
-              "Mu",
-              "KASVIS",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Muikku-kasviskiusaus",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "L",
-              "Mu",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-2",
-            "title": "MY CHOICE",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Sitruunariisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
-            "title": "MY SOUP",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Tulista tomaattikeittoa",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:17.853Z"
-      },
-      "jamk-cube": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Vegaanista kasviskiusausta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broileria sweet & sour",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -5599,16 +5382,14 @@
             "isLactoseFree": true
           },
           {
-            "id": "juvenes-pkg-2",
+            "id": "juvenes-pkg-3",
             "title": "MY SOUP",
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Porkkana-basilikakeittoa",
+                "name": "Bataatti-kurpitsakeittoa",
                 "diets": [
                   "G",
-                  "M",
-                  "Mu",
                   "VEG",
                   "*",
                   "SIS.LUOMUA"
@@ -5618,11 +5399,386 @@
                 "isHeart": true
               },
               {
-                "name": "Kaksi valinnaista proteiinia",
+                "name": "Kolme valinnaista proteiinia",
                 "diets": [],
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": false
+          },
+          {
+            "id": "juvenes-pkg-4",
+            "title": "LEIPÄATERIA",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Curry-kanapatonki",
+                "diets": [
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "M"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": false,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:17.475Z"
+      },
+      "jamk-curve": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Kasvis-papukroketteja",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Kurkkuraitaa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "M",
+              "Mu",
+              "VEG",
+              "*"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Broilernakkeja",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Ruskeaa kastiketta",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Meillä tehtyä perunamuusia",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "L",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY CHOICE",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Aasialaista possupataa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "*",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Appelsiini-porkkanasosekeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:25.268Z"
+      },
+      "jamk-cube": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Soija-nuudelivuokaa",
+                "diets": [
+                  "L",
+                  "M",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "M",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Makkarastroganoff",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Kermaista kalakeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
               },
               {
                 "name": "Runsas salaattipöytä",
@@ -5634,14 +5790,12 @@
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
+              "*"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -5671,7 +5825,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:21.902Z"
+        "fetchedAt": "2026-12-03T04:41:32.595Z"
       },
       "fiilu": {
         "success": true,
@@ -5958,7 +6112,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:25.373Z"
+        "fetchedAt": "2026-12-03T04:41:38.014Z"
       }
     },
     "2026-12-02": {
@@ -6038,49 +6192,16 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:51.621Z"
+        "fetchedAt": "2026-12-03T04:40:42.010Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:54.728Z"
+        "fetchedAt": "2026-12-03T04:40:46.658Z"
       },
       "taide-tiede": {
         "success": true,
         "packages": [
-          {
-            "id": "pkg-0",
-            "title": "Juusto-yrttikeittoa",
-            "price": "Opiskelija 3,10€ / Jatko-opiskelija 6,25€ / Henkilökunta/ Vierailija 6,75€    ",
-            "meals": [
-              {
-                "name": "Juusto-yrttikeittoa",
-                "diets": [
-                  "*",
-                  "A",
-                  "G",
-                  "ILM",
-                  "L"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "isClimate": true,
-                "isHeart": true,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "*",
-              "A",
-              "G",
-              "ILM",
-              "L"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
           {
             "id": "pkg-1",
             "title": "Italialaisia kasvispyöryköitä",
@@ -6324,333 +6445,9 @@
             "isVegan": true,
             "isGlutenFree": true,
             "isLactoseFree": true
-          },
-          {
-            "id": "pkg-6",
-            "title": "Juusto-yrttikeittoa",
-            "price": "Opiskelija 5,50€ / Jatko-opiskelija 8,51€ / Henkilökunta / Vierailija 9,70€",
-            "meals": [
-              {
-                "name": "Juusto-yrttikeittoa",
-                "diets": [
-                  "*",
-                  "A",
-                  "G",
-                  "ILM",
-                  "L"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "isClimate": true,
-                "isHeart": true,
-                "co2": null
-              },
-              {
-                "name": "Paahdettuja siemeniä",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "*",
-              "A",
-              "G",
-              "ILM",
-              "L",
-              "M",
-              "Veg"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "pkg-7",
-            "title": "Meidän keittiön kesäkurpitsa-halloumipihvejä",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Meidän keittiön kesäkurpitsa-halloumipihvejä",
-                "diets": [
-                  "A",
-                  "VL"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Harissajogurttia",
-                "diets": [
-                  "A",
-                  "G",
-                  "ILM",
-                  "L"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "isClimate": true,
-                "co2": null
-              },
-              {
-                "name": "Lämmintä perunasalaattia ja pikkelöityä punasipulia",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "A",
-              "VL",
-              "G",
-              "ILM",
-              "L",
-              "M",
-              "Veg"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "pkg-8",
-            "title": "Paahdettua maissia gremolata",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Paahdettua maissia gremolata",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg",
-                  "VS"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "G",
-              "L",
-              "M",
-              "Veg",
-              "VS"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "pkg-9",
-            "title": "Lakritsirahkaa",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Lakritsirahkaa",
-                "diets": [
-                  "A",
-                  "G",
-                  "L"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "A",
-              "G",
-              "L"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "pkg-10",
-            "title": "Vihersalaattia",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Vihersalaattia",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Omena-lehtikaalisalaattia ja paahdettuja siemeniä",
-                "diets": [
-                  "A",
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Sitruunalla ja oliivilla marinoitua perunaa",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Kreikkalaisia kikherneitä",
-                "diets": [
-                  "A",
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Kauden kasviksia",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Kauden hedelmä",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Aprikoosi-rusinachutneytä",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Pikkelöity kyssäkaali",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Valkopapuhummus",
-                "diets": [
-                  "A",
-                  "L",
-                  "M",
-                  "Veg",
-                  "VS"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Vinaigrettea",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Mango-passionshotti",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Vaahdotettua ruskistettua voita",
-                "diets": [
-                  "G",
-                  "L"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "G",
-              "L",
-              "M",
-              "Veg",
-              "A",
-              "VS"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:58.679Z"
+        "fetchedAt": "2026-12-03T04:40:53.607Z"
       },
       "syke": {
         "success": true,
@@ -6853,7 +6650,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:00.387Z"
+        "fetchedAt": "2026-12-03T04:40:54.992Z"
       },
       "belvedere": {
         "success": true,
@@ -6909,7 +6706,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:01.027Z"
+        "fetchedAt": "2026-12-03T04:40:56.536Z"
       },
       "tilia": {
         "success": true,
@@ -6976,7 +6773,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.133Z"
+        "fetchedAt": "2026-12-03T04:40:58.446Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -7043,7 +6840,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.578Z"
+        "fetchedAt": "2026-12-03T04:40:59.798Z"
       },
       "piato": {
         "success": true,
@@ -7202,7 +6999,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.218Z"
+        "fetchedAt": "2026-12-03T04:41:00.592Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -7398,7 +7195,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.863Z"
+        "fetchedAt": "2026-12-03T04:41:02.856Z"
       },
       "ylisto": {
         "success": true,
@@ -7497,7 +7294,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.145Z"
+        "fetchedAt": "2026-12-03T04:41:03.990Z"
       },
       "kvarkki": {
         "success": true,
@@ -7541,9 +7338,40 @@
             "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
+          },
+          {
+            "id": "pkg-1",
+            "title": "Mifua Sweet & Sour",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Mifua Sweet & Sour",
+                "diets": [
+                  "*",
+                  "A",
+                  "G",
+                  "ILM",
+                  "L"
+                ],
+                "allergens": [],
+                "isClimate": true,
+                "isHeart": true
+              }
+            ],
+            "diets": [
+              "*",
+              "A",
+              "G",
+              "ILM",
+              "L"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.671Z"
+        "fetchedAt": "2026-12-03T04:41:05.288Z"
       },
       "salvia": {
         "success": true,
@@ -7655,7 +7483,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:06.621Z"
+        "fetchedAt": "2026-12-03T04:41:06.453Z"
       },
       "anna-kangas": {
         "success": true,
@@ -7787,7 +7615,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:09.249Z"
+        "fetchedAt": "2026-12-03T04:41:10.306Z"
       },
       "uno": {
         "success": true,
@@ -7914,7 +7742,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:11.848Z"
+        "fetchedAt": "2026-12-03T04:41:14.331Z"
       },
       "rentukka": {
         "success": true,
@@ -8073,37 +7901,6 @@
             "isLactoseFree": true
           },
           {
-            "id": "pkg-4",
-            "title": "Täyteläistä kalakeittoa",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Täyteläistä kalakeittoa",
-                "diets": [
-                  "*",
-                  "A",
-                  "G",
-                  "ILM",
-                  "L"
-                ],
-                "allergens": [],
-                "isClimate": true,
-                "isHeart": true
-              }
-            ],
-            "diets": [
-              "*",
-              "A",
-              "G",
-              "ILM",
-              "L"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
             "id": "pkg-5",
             "title": "Lakritsirahkaa",
             "price": "3,10 €",
@@ -8130,7 +7927,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:13.109Z"
+        "fetchedAt": "2026-12-03T04:41:15.124Z"
       },
       "jamk-twist": {
         "success": true,
@@ -8382,7 +8179,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:14.760Z"
+        "fetchedAt": "2026-12-03T04:41:18.714Z"
       },
       "jamk-curve": {
         "success": true,
@@ -8604,7 +8401,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:18.592Z"
+        "fetchedAt": "2026-12-03T04:41:26.364Z"
       },
       "jamk-cube": {
         "success": true,
@@ -8766,38 +8563,11 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:22.530Z"
+        "fetchedAt": "2026-12-03T04:41:33.605Z"
       },
       "fiilu": {
         "success": true,
         "packages": [
-          {
-            "id": "pkg-0",
-            "title": "Kebab iskender",
-            "price": "14,00€",
-            "meals": [
-              {
-                "name": "Kebab iskender",
-                "diets": [
-                  "A",
-                  "L",
-                  "VS"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              }
-            ],
-            "diets": [
-              "A",
-              "L",
-              "VS"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": false,
-            "isLactoseFree": true
-          },
           {
             "id": "pkg-1",
             "title": "Luomutofu-kasviscurrya",
@@ -8984,7 +8754,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:25.638Z"
+        "fetchedAt": "2026-12-03T04:41:38.545Z"
       }
     },
     "2026-12-03": {
@@ -9102,12 +8872,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:51.621Z"
+        "fetchedAt": "2026-12-03T04:40:42.010Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:55.441Z"
+        "fetchedAt": "2026-12-03T04:40:47.908Z"
       },
       "taide-tiede": {
         "success": true,
@@ -9763,7 +9533,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:58.851Z"
+        "fetchedAt": "2026-12-03T04:40:53.980Z"
       },
       "syke": {
         "success": true,
@@ -9916,7 +9686,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:00.387Z"
+        "fetchedAt": "2026-12-03T04:40:54.992Z"
       },
       "belvedere": {
         "success": true,
@@ -9972,7 +9742,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:01.027Z"
+        "fetchedAt": "2026-12-03T04:40:56.536Z"
       },
       "tilia": {
         "success": true,
@@ -10099,7 +9869,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.133Z"
+        "fetchedAt": "2026-12-03T04:40:58.446Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -10164,7 +9934,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.578Z"
+        "fetchedAt": "2026-12-03T04:40:59.798Z"
       },
       "piato": {
         "success": true,
@@ -10305,7 +10075,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.218Z"
+        "fetchedAt": "2026-12-03T04:41:00.592Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -10510,7 +10280,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:04.260Z"
+        "fetchedAt": "2026-12-03T04:41:03.044Z"
       },
       "ylisto": {
         "success": true,
@@ -10633,7 +10403,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.145Z"
+        "fetchedAt": "2026-12-03T04:41:03.990Z"
       },
       "kvarkki": {
         "success": true,
@@ -10708,7 +10478,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.671Z"
+        "fetchedAt": "2026-12-03T04:41:05.288Z"
       },
       "salvia": {
         "success": true,
@@ -10824,7 +10594,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:06.766Z"
+        "fetchedAt": "2026-12-03T04:41:06.638Z"
       },
       "anna-kangas": {
         "success": true,
@@ -10975,7 +10745,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:09.835Z"
+        "fetchedAt": "2026-12-03T04:41:11.243Z"
       },
       "uno": {
         "success": true,
@@ -11133,7 +10903,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:11.848Z"
+        "fetchedAt": "2026-12-03T04:41:14.331Z"
       },
       "rentukka": {
         "success": true,
@@ -11332,7 +11102,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:13.109Z"
+        "fetchedAt": "2026-12-03T04:41:15.124Z"
       },
       "jamk-twist": {
         "success": true,
@@ -11548,7 +11318,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:15.279Z"
+        "fetchedAt": "2026-12-03T04:41:19.817Z"
       },
       "jamk-curve": {
         "success": true,
@@ -11600,24 +11370,8 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kirjolohipihvit Välimeren tapaan",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Sitruunaista jogurttikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu"
-                ],
+                "name": "Uunikalaa kermaisessa juureskastikkeessa G, L, Mu",
+                "diets": [],
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": false
@@ -11650,9 +11404,8 @@
               "G",
               "M",
               "Mu",
-              "*",
-              "L",
-              "VEG"
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -11744,7 +11497,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:19.107Z"
+        "fetchedAt": "2026-12-03T04:41:27.489Z"
       },
       "jamk-cube": {
         "success": true,
@@ -11933,7 +11686,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:23.127Z"
+        "fetchedAt": "2026-12-03T04:41:34.595Z"
       },
       "fiilu": {
         "success": true,
@@ -12102,7 +11855,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:25.808Z"
+        "fetchedAt": "2026-12-03T04:41:38.783Z"
       }
     },
     "2026-12-04": {
@@ -12181,12 +11934,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:51.621Z"
+        "fetchedAt": "2026-12-03T04:40:42.010Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:56.158Z"
+        "fetchedAt": "2026-12-03T04:40:49.157Z"
       },
       "taide-tiede": {
         "success": true,
@@ -12748,7 +12501,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:31:59.835Z"
+        "fetchedAt": "2026-12-03T04:40:54.182Z"
       },
       "syke": {
         "success": true,
@@ -12903,12 +12656,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:00.387Z"
+        "fetchedAt": "2026-12-03T04:40:54.992Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:01.201Z"
+        "fetchedAt": "2026-12-03T04:40:57.716Z"
       },
       "tilia": {
         "success": true,
@@ -13015,7 +12768,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.133Z"
+        "fetchedAt": "2026-12-03T04:40:58.446Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -13123,7 +12876,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:02.578Z"
+        "fetchedAt": "2026-12-03T04:40:59.798Z"
       },
       "piato": {
         "success": true,
@@ -13254,7 +13007,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.218Z"
+        "fetchedAt": "2026-12-03T04:41:00.592Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -13429,7 +13182,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:04.625Z"
+        "fetchedAt": "2026-12-03T04:41:03.236Z"
       },
       "ylisto": {
         "success": true,
@@ -13524,7 +13277,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.145Z"
+        "fetchedAt": "2026-12-03T04:41:03.990Z"
       },
       "kvarkki": {
         "success": true,
@@ -13572,7 +13325,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:05.671Z"
+        "fetchedAt": "2026-12-03T04:41:05.288Z"
       },
       "salvia": {
         "success": true,
@@ -13700,7 +13453,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:06.921Z"
+        "fetchedAt": "2026-12-03T04:41:06.877Z"
       },
       "anna-kangas": {
         "success": true,
@@ -13768,7 +13521,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:10.407Z"
+        "fetchedAt": "2026-12-03T04:41:12.169Z"
       },
       "uno": {
         "success": true,
@@ -13877,7 +13630,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:11.848Z"
+        "fetchedAt": "2026-12-03T04:41:14.331Z"
       },
       "rentukka": {
         "success": true,
@@ -14025,7 +13778,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:13.109Z"
+        "fetchedAt": "2026-12-03T04:41:15.124Z"
       },
       "jamk-twist": {
         "success": true,
@@ -14156,31 +13909,6 @@
           },
           {
             "id": "juvenes-pkg-2",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Jauhelihapuikkoja",
-                "diets": [
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "M",
-              "Mu"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": false,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
             "title": "STREET FOOD",
             "price": "3,10 €",
             "meals": [
@@ -14234,7 +13962,7 @@
             "isLactoseFree": true
           },
           {
-            "id": "juvenes-pkg-4",
+            "id": "juvenes-pkg-3",
             "title": "MY SOUP",
             "price": "3,10 €",
             "meals": [
@@ -14270,7 +13998,7 @@
             "isLactoseFree": true
           },
           {
-            "id": "juvenes-pkg-5",
+            "id": "juvenes-pkg-4",
             "title": "LEIPÄATERIA",
             "price": "3,10 €",
             "meals": [
@@ -14295,7 +14023,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:15.796Z"
+        "fetchedAt": "2026-12-03T04:41:20.907Z"
       },
       "jamk-curve": {
         "success": true,
@@ -14508,7 +14236,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:19.622Z"
+        "fetchedAt": "2026-12-03T04:41:28.562Z"
       },
       "jamk-cube": {
         "success": true,
@@ -14706,7 +14434,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:23.771Z"
+        "fetchedAt": "2026-12-03T04:41:35.564Z"
       },
       "fiilu": {
         "success": true,
@@ -14882,19 +14610,19 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:25.984Z"
+        "fetchedAt": "2026-12-03T04:41:39.030Z"
       }
     },
     "2026-12-05": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:51.802Z"
+        "fetchedAt": "2026-12-03T04:40:42.223Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:56.867Z"
+        "fetchedAt": "2026-12-03T04:40:50.405Z"
       },
       "taide-tiede": {
         "success": true,
@@ -15075,27 +14803,27 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:00.010Z"
+        "fetchedAt": "2026-12-03T04:40:54.562Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:00.586Z"
+        "fetchedAt": "2026-12-03T04:40:55.646Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:01.577Z"
+        "fetchedAt": "2026-12-03T04:40:57.933Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:02.301Z"
+        "fetchedAt": "2026-12-03T04:40:58.674Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:02.718Z"
+        "fetchedAt": "2026-12-03T04:41:00.024Z"
       },
       "piato": {
         "success": true,
@@ -15206,27 +14934,27 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:03.218Z"
+        "fetchedAt": "2026-12-03T04:41:00.592Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:04.781Z"
+        "fetchedAt": "2026-12-03T04:41:03.446Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:05.339Z"
+        "fetchedAt": "2026-12-03T04:41:04.884Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:05.811Z"
+        "fetchedAt": "2026-12-03T04:41:05.500Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:07.071Z"
+        "fetchedAt": "2026-12-03T04:41:07.100Z"
       },
       "anna-kangas": {
         "success": true,
@@ -15237,42 +14965,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Mureaa kananpoikaa curry-kookoskastikkeessa",
+                "name": "Juustoista broilerikeittoa",
                 "diets": [
                   "G",
-                  "M",
+                  "L",
                   "Mu",
-                  "*",
                   "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Täysjyväriisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "SIS.LUOMUA"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -15282,9 +14994,33 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "TexMex jauhismuru-kasvispelti",
+                "name": "Linssimureketta jouluisilla mausteilla",
                 "diets": [
                   "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Tomaattinen vihannessalsakastike",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
                   "Mu",
                   "VEG",
                   "*"
@@ -15296,22 +15032,66 @@
             ],
             "diets": [
               "G",
-              "Mu",
               "VEG",
+              "M",
+              "Mu",
               "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
             "isGlutenFree": true,
-            "isLactoseFree": false
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Tomaatti-vuohenjuustokeittoa",
+                "diets": [
+                  "G",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Marinoituja kikherneitä",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "Mu",
+              "SIS.LUOMUA",
+              "L",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:11.123Z"
+        "fetchedAt": "2026-12-03T04:41:13.120Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:12.688Z"
+        "fetchedAt": "2026-12-03T04:41:14.551Z"
       },
       "rentukka": {
         "success": true,
@@ -15441,7 +15221,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:13.109Z"
+        "fetchedAt": "2026-12-03T04:41:15.124Z"
       },
       "jamk-twist": {
         "success": true,
@@ -15452,25 +15232,31 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Meksikolaista kasvispannua",
+                "name": "Luomutofua kookos-currykastikeessa",
                 "diets": [
                   "G",
-                  "KA",
                   "M",
                   "Mu",
-                  "KASVIS",
-                  "VEG"
+                  "VEG",
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "nyhtökaurasta",
-                "diets": [],
+                "name": "Riisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -15485,11 +15271,11 @@
             ],
             "diets": [
               "G",
-              "KA",
               "M",
               "Mu",
-              "KASVIS",
-              "VEG"
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -15502,15 +15288,15 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Muikku-kasviskiusaus",
+                "name": "Savulohikiusausta",
                 "diets": [
                   "G",
                   "L",
-                  "Mu"
+                  "*"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -15526,7 +15312,7 @@
             "diets": [
               "G",
               "L",
-              "Mu",
+              "*",
               "VEG"
             ],
             "isVegetarian": true,
@@ -15540,378 +15326,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
+                "name": "Broilerwokkia",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "VEG"
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "Sitruunariisiä",
+                "name": "Riisiä",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
                   "VEG",
                   "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
-            "title": "MY SOUP",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Tulista tomaattikeittoa",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Kolme valinnaista proteiinia",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-4",
-            "title": "LEIPÄATERIA",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Pitatasku chili-kanatäytteellä",
-                "diets": [
-                  "M"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "M"
-            ],
-            "isVegetarian": false,
-            "isVegan": false,
-            "isGlutenFree": false,
-            "isLactoseFree": true
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:16.326Z"
-      },
-      "jamk-curve": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Meksikolaista kasvispannua",
-                "diets": [
-                  "G",
-                  "KA",
-                  "M",
-                  "Mu",
-                  "KASVIS",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "nyhtökaurasta",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "KA",
-              "M",
-              "Mu",
-              "KASVIS",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Muikku-kasviskiusaus",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "L",
-              "Mu",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-2",
-            "title": "MY CHOICE",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Sitruunariisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-3",
-            "title": "MY SOUP",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Tulista tomaattikeittoa",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:20.156Z"
-      },
-      "jamk-cube": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Vegaanista kasviskiusausta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "SIS.LUOMUA"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broileria sweet & sour",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -15942,16 +15376,14 @@
             "isLactoseFree": true
           },
           {
-            "id": "juvenes-pkg-2",
+            "id": "juvenes-pkg-3",
             "title": "MY SOUP",
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Porkkana-basilikakeittoa",
+                "name": "Bataatti-kurpitsakeittoa",
                 "diets": [
                   "G",
-                  "M",
-                  "Mu",
                   "VEG",
                   "*",
                   "SIS.LUOMUA"
@@ -15961,11 +15393,386 @@
                 "isHeart": true
               },
               {
-                "name": "Kaksi valinnaista proteiinia",
+                "name": "Kolme valinnaista proteiinia",
                 "diets": [],
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": false
+          },
+          {
+            "id": "juvenes-pkg-4",
+            "title": "LEIPÄATERIA",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Curry-kanapatonki",
+                "diets": [
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "M"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": false,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:21.975Z"
+      },
+      "jamk-curve": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Kasvis-papukroketteja",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Kurkkuraitaa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "M",
+              "Mu",
+              "VEG",
+              "*"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Broilernakkeja",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Ruskeaa kastiketta",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Meillä tehtyä perunamuusia",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "L",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY CHOICE",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Aasialaista possupataa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "*",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Appelsiini-porkkanasosekeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:29.623Z"
+      },
+      "jamk-cube": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Soija-nuudelivuokaa",
+                "diets": [
+                  "L",
+                  "M",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "M",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Makkarastroganoff",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Kermaista kalakeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
               },
               {
                 "name": "Runsas salaattipöytä",
@@ -15977,14 +15784,12 @@
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
+              "*"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -16014,74 +15819,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:24.379Z"
+        "fetchedAt": "2026-12-03T04:41:36.574Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:26.143Z"
+        "fetchedAt": "2026-12-03T04:41:39.244Z"
       }
     },
     "2026-12-06": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:52.196Z"
+        "fetchedAt": "2026-12-03T04:40:42.449Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:31:57.583Z"
+        "fetchedAt": "2026-12-03T04:40:51.661Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:00.182Z"
+        "fetchedAt": "2026-12-03T04:40:54.792Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:00.831Z"
+        "fetchedAt": "2026-12-03T04:40:56.290Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:01.973Z"
+        "fetchedAt": "2026-12-03T04:40:58.165Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:02.463Z"
+        "fetchedAt": "2026-12-03T04:40:58.888Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:03.088Z"
+        "fetchedAt": "2026-12-03T04:41:00.245Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:03.370Z"
+        "fetchedAt": "2026-12-03T04:41:00.817Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:04.934Z"
+        "fetchedAt": "2026-12-03T04:41:03.658Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:05.536Z"
+        "fetchedAt": "2026-12-03T04:41:05.102Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:05.959Z"
+        "fetchedAt": "2026-12-03T04:41:05.739Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:07.226Z"
+        "fetchedAt": "2026-12-03T04:41:07.312Z"
       },
       "anna-kangas": {
         "success": true,
@@ -16092,7 +15897,243 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Mureaa kananpoikaa curry-kookoskastikkeessa",
+                "name": "Juustoista broilerikeittoa",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "Mu",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Linssimureketta jouluisilla mausteilla",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Tomaattinen vihannessalsakastike",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              }
+            ],
+            "diets": [
+              "G",
+              "VEG",
+              "M",
+              "Mu",
+              "*"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "MY SOUP",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Tomaatti-vuohenjuustokeittoa",
+                "diets": [
+                  "G",
+                  "Mu",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Marinoituja kikherneitä",
+                "diets": [
+                  "G",
+                  "L",
+                  "M",
+                  "Mu",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "Mu",
+              "SIS.LUOMUA",
+              "L",
+              "M",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          }
+        ],
+        "fetchedAt": "2026-12-03T04:41:14.014Z"
+      },
+      "uno": {
+        "success": false,
+        "packages": [],
+        "fetchedAt": "2026-12-03T04:41:14.766Z"
+      },
+      "rentukka": {
+        "success": false,
+        "packages": [],
+        "fetchedAt": "2026-12-03T04:41:15.328Z"
+      },
+      "jamk-twist": {
+        "success": true,
+        "packages": [
+          {
+            "id": "juvenes-pkg-0",
+            "title": "KASVISLOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Luomutofua kookos-currykastikeessa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Riisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "M",
+              "Mu",
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-1",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Savulohikiusausta",
+                "diets": [
+                  "G",
+                  "L",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "G",
+              "L",
+              "*",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-2",
+            "title": "STREET FOOD",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Broilerwokkia",
                 "diets": [
                   "G",
                   "M",
@@ -16105,7 +16146,7 @@
                 "isHeart": true
               },
               {
-                "name": "Täysjyväriisiä",
+                "name": "Riisiä",
                 "diets": [
                   "G",
                   "M",
@@ -16116,6 +16157,16 @@
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
               }
             ],
             "diets": [
@@ -16132,213 +16183,14 @@
             "isLactoseFree": true
           },
           {
-            "id": "juvenes-pkg-1",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "TexMex jauhismuru-kasvispelti",
-                "diets": [
-                  "G",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              }
-            ],
-            "diets": [
-              "G",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": false
-          }
-        ],
-        "fetchedAt": "2026-12-01T23:32:11.720Z"
-      },
-      "uno": {
-        "success": false,
-        "packages": [],
-        "fetchedAt": "2026-12-01T23:32:12.843Z"
-      },
-      "rentukka": {
-        "success": false,
-        "packages": [],
-        "fetchedAt": "2026-12-01T23:32:13.289Z"
-      },
-      "jamk-twist": {
-        "success": true,
-        "packages": [
-          {
-            "id": "juvenes-pkg-0",
-            "title": "KASVISLOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Meksikolaista kasvispannua",
-                "diets": [
-                  "G",
-                  "KA",
-                  "M",
-                  "Mu",
-                  "KASVIS",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "nyhtökaurasta",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "KA",
-              "M",
-              "Mu",
-              "KASVIS",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-1",
-            "title": "LOUNAS",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Muikku-kasviskiusaus",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "L",
-              "Mu",
-              "VEG"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
-            "id": "juvenes-pkg-2",
-            "title": "STREET FOOD",
-            "price": "3,10 €",
-            "meals": [
-              {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Sitruunariisiä",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Lämmin kasvislisäke",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              }
-            ],
-            "diets": [
-              "G",
-              "M",
-              "Mu",
-              "VEG",
-              "*"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
-          },
-          {
             "id": "juvenes-pkg-3",
             "title": "MY SOUP",
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Tulista tomaattikeittoa",
+                "name": "Bataatti-kurpitsakeittoa",
                 "diets": [
                   "G",
-                  "M",
-                  "Mu",
                   "VEG",
                   "*",
                   "SIS.LUOMUA"
@@ -16357,8 +16209,6 @@
             ],
             "diets": [
               "G",
-              "M",
-              "Mu",
               "VEG",
               "*",
               "SIS.LUOMUA"
@@ -16366,7 +16216,7 @@
             "isVegetarian": true,
             "isVegan": true,
             "isGlutenFree": true,
-            "isLactoseFree": true
+            "isLactoseFree": false
           },
           {
             "id": "juvenes-pkg-4",
@@ -16374,7 +16224,7 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Pitatasku chili-kanatäytteellä",
+                "name": "Curry-kanapatonki",
                 "diets": [
                   "M"
                 ],
@@ -16392,7 +16242,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:16.839Z"
+        "fetchedAt": "2026-12-03T04:41:23.105Z"
       },
       "jamk-curve": {
         "success": true,
@@ -16403,13 +16253,25 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Meksikolaista kasvispannua",
+                "name": "Kasvis-papukroketteja",
                 "diets": [
                   "G",
-                  "KA",
+                  "L",
                   "M",
                   "Mu",
-                  "KASVIS",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Kurkkuraitaa",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
                   "VEG"
                 ],
                 "allergens": [],
@@ -16417,11 +16279,17 @@
                 "isHeart": false
               },
               {
-                "name": "nyhtökaurasta",
-                "diets": [],
+                "name": "Paprikariisiä",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
                 "name": "Lämmin kasvislisäke",
@@ -16436,11 +16304,11 @@
             ],
             "diets": [
               "G",
-              "KA",
+              "L",
               "M",
               "Mu",
-              "KASVIS",
-              "VEG"
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -16453,7 +16321,32 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Muikku-kasviskiusaus",
+                "name": "Broilernakkeja",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Ruskeaa kastiketta",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Meillä tehtyä perunamuusia",
                 "diets": [
                   "G",
                   "L",
@@ -16476,8 +16369,11 @@
             ],
             "diets": [
               "G",
-              "L",
+              "M",
               "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "L",
               "VEG"
             ],
             "isVegetarian": true,
@@ -16491,30 +16387,19 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin koipireisi",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Tulista currykastiketta",
+                "name": "Aasialaista possupataa",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "VEG"
+                  "*"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": false
+                "isHeart": true
               },
               {
-                "name": "Sitruunariisiä",
+                "name": "Paprikariisiä",
                 "diets": [
                   "G",
                   "M",
@@ -16541,8 +16426,8 @@
               "G",
               "M",
               "Mu",
-              "VEG",
-              "*"
+              "*",
+              "VEG"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -16555,35 +16440,31 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Tulista tomaattikeittoa",
+                "name": "Appelsiini-porkkanasosekeittoa",
                 "diets": [
                   "G",
-                  "M",
+                  "L",
                   "Mu",
-                  "VEG",
-                  "*",
                   "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "VEG",
-              "*",
               "SIS.LUOMUA"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:20.680Z"
+        "fetchedAt": "2026-12-03T04:41:30.708Z"
       },
       "jamk-cube": {
         "success": true,
@@ -16594,12 +16475,10 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Vegaanista kasviskiusausta",
+                "name": "Soija-nuudelivuokaa",
                 "diets": [
-                  "G",
+                  "L",
                   "M",
-                  "Mu",
-                  "VEG",
                   "SIS.LUOMUA"
                 ],
                 "allergens": [],
@@ -16618,11 +16497,11 @@
               }
             ],
             "diets": [
-              "G",
+              "L",
               "M",
-              "Mu",
-              "VEG",
-              "SIS.LUOMUA"
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -16635,13 +16514,26 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broileria sweet & sour",
+                "name": "Makkarastroganoff",
+                "diets": [
+                  "G",
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Paahdettuja perunoita",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "*",
-                  "SIS.LUOMUA"
+                  "VEG",
+                  "*"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -16660,10 +16552,11 @@
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
               "*",
               "SIS.LUOMUA",
+              "M",
               "VEG"
             ],
             "isVegetarian": true,
@@ -16677,25 +16570,16 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Porkkana-basilikakeittoa",
+                "name": "Kermaista kalakeittoa",
                 "diets": [
                   "G",
-                  "M",
+                  "L",
                   "Mu",
-                  "VEG",
-                  "*",
-                  "SIS.LUOMUA"
+                  "*"
                 ],
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": true
-              },
-              {
-                "name": "Kaksi valinnaista proteiinia",
-                "diets": [],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
               },
               {
                 "name": "Runsas salaattipöytä",
@@ -16707,14 +16591,12 @@
             ],
             "diets": [
               "G",
-              "M",
+              "L",
               "Mu",
-              "VEG",
-              "*",
-              "SIS.LUOMUA"
+              "*"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           },
@@ -16744,12 +16626,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-01T23:32:24.984Z"
+        "fetchedAt": "2026-12-03T04:41:37.532Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-01T23:32:26.299Z"
+        "fetchedAt": "2026-12-03T04:41:39.453Z"
       }
     }
   }
