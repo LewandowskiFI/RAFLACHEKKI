@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:56:42.482Z",
+  "updatedAt": "2026-12-16T15:50:31.664Z",
   "dates": [
     "2026-12-14",
     "2026-12-15",
@@ -648,12 +648,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:42.944Z"
+        "fetchedAt": "2026-12-16T15:50:32.054Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:45.481Z"
+        "fetchedAt": "2026-12-16T15:50:34.835Z"
       },
       "taide-tiede": {
         "success": true,
@@ -996,12 +996,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:51.265Z"
+        "fetchedAt": "2026-12-16T15:50:41.887Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:53.217Z"
+        "fetchedAt": "2026-12-16T15:50:45.737Z"
       },
       "belvedere": {
         "success": true,
@@ -1057,7 +1057,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:54.825Z"
+        "fetchedAt": "2026-12-16T15:50:47.446Z"
       },
       "tilia": {
         "success": true,
@@ -1165,7 +1165,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.289Z"
+        "fetchedAt": "2026-12-16T15:50:48.596Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -1225,7 +1225,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.913Z"
+        "fetchedAt": "2026-12-16T15:50:49.379Z"
       },
       "piato": {
         "success": true,
@@ -1338,7 +1338,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.270Z"
+        "fetchedAt": "2026-12-16T15:50:49.905Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -1507,7 +1507,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.753Z"
+        "fetchedAt": "2026-12-16T15:50:51.136Z"
       },
       "ylisto": {
         "success": true,
@@ -1619,12 +1619,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:58.040Z"
+        "fetchedAt": "2026-12-16T15:50:52.848Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:58.700Z"
+        "fetchedAt": "2026-12-16T15:50:54.143Z"
       },
       "salvia": {
         "success": true,
@@ -1720,7 +1720,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:01.391Z"
+        "fetchedAt": "2026-12-16T15:50:56.162Z"
       },
       "anna-kangas": {
         "success": true,
@@ -1745,7 +1745,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:03.431Z"
+        "fetchedAt": "2026-12-16T15:50:58.377Z"
       },
       "uno": {
         "success": true,
@@ -1860,7 +1860,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:06.065Z"
+        "fetchedAt": "2026-12-16T15:51:01.783Z"
       },
       "rentukka": {
         "success": true,
@@ -1934,7 +1934,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:07.584Z"
+        "fetchedAt": "2026-12-16T15:51:03.777Z"
       },
       "jamk-twist": {
         "success": true,
@@ -1975,6 +1975,13 @@
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": true
+              },
+              {
+                "name": "Pyydä vegaaninen henkilökunnalta",
+                "diets": [],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
               }
             ],
             "diets": [
@@ -2043,9 +2050,50 @@
             "isVegan": true,
             "isGlutenFree": true,
             "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Jauhelihalasagnettea",
+                "diets": [
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:08.498Z"
+        "fetchedAt": "2026-12-16T15:51:05.506Z"
       },
       "jamk-curve": {
         "success": true,
@@ -2166,7 +2214,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:12.110Z"
+        "fetchedAt": "2026-12-16T15:51:10.063Z"
       },
       "jamk-cube": {
         "success": true,
@@ -2293,7 +2341,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:15.462Z"
+        "fetchedAt": "2026-12-16T15:51:14.278Z"
       },
       "fiilu": {
         "success": true,
@@ -2497,7 +2545,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:17.958Z"
+        "fetchedAt": "2026-12-16T15:51:18.120Z"
       }
     },
     "2026-12-15": {
@@ -2562,12 +2610,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:42.944Z"
+        "fetchedAt": "2026-12-16T15:50:32.054Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:46.336Z"
+        "fetchedAt": "2026-12-16T15:50:36.087Z"
       },
       "taide-tiede": {
         "success": true,
@@ -2921,12 +2969,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:51.409Z"
+        "fetchedAt": "2026-12-16T15:50:43.608Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:53.389Z"
+        "fetchedAt": "2026-12-16T15:50:46.020Z"
       },
       "belvedere": {
         "success": true,
@@ -2982,7 +3030,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:54.825Z"
+        "fetchedAt": "2026-12-16T15:50:47.446Z"
       },
       "tilia": {
         "success": true,
@@ -3055,7 +3103,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.289Z"
+        "fetchedAt": "2026-12-16T15:50:48.596Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -3079,7 +3127,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.913Z"
+        "fetchedAt": "2026-12-16T15:50:49.379Z"
       },
       "piato": {
         "success": true,
@@ -3219,7 +3267,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.270Z"
+        "fetchedAt": "2026-12-16T15:50:49.905Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -3383,7 +3431,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.962Z"
+        "fetchedAt": "2026-12-16T15:50:51.338Z"
       },
       "ylisto": {
         "success": true,
@@ -3487,12 +3535,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:58.040Z"
+        "fetchedAt": "2026-12-16T15:50:52.848Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:58.850Z"
+        "fetchedAt": "2026-12-16T15:50:54.393Z"
       },
       "salvia": {
         "success": true,
@@ -3594,7 +3642,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:01.528Z"
+        "fetchedAt": "2026-12-16T15:50:56.406Z"
       },
       "anna-kangas": {
         "success": true,
@@ -3619,7 +3667,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:03.899Z"
+        "fetchedAt": "2026-12-16T15:50:58.857Z"
       },
       "uno": {
         "success": true,
@@ -3674,7 +3722,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:06.065Z"
+        "fetchedAt": "2026-12-16T15:51:01.783Z"
       },
       "rentukka": {
         "success": true,
@@ -3868,7 +3916,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:07.584Z"
+        "fetchedAt": "2026-12-16T15:51:03.777Z"
       },
       "jamk-twist": {
         "success": true,
@@ -3909,6 +3957,13 @@
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": true
+              },
+              {
+                "name": "Pyydä vegaaninen henkilökunnalta",
+                "diets": [],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
               }
             ],
             "diets": [
@@ -3977,9 +4032,50 @@
             "isVegan": true,
             "isGlutenFree": true,
             "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Jauhelihalasagnettea",
+                "diets": [
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:08.976Z"
+        "fetchedAt": "2026-12-16T15:51:06.150Z"
       },
       "jamk-curve": {
         "success": true,
@@ -4100,7 +4196,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:12.597Z"
+        "fetchedAt": "2026-12-16T15:51:10.714Z"
       },
       "jamk-cube": {
         "success": true,
@@ -4227,7 +4323,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:15.832Z"
+        "fetchedAt": "2026-12-16T15:51:14.759Z"
       },
       "fiilu": {
         "success": true,
@@ -4423,7 +4519,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:18.206Z"
+        "fetchedAt": "2026-12-16T15:51:18.374Z"
       }
     },
     "2026-12-16": {
@@ -4487,12 +4583,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:42.944Z"
+        "fetchedAt": "2026-12-16T15:50:32.054Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:47.188Z"
+        "fetchedAt": "2026-12-16T15:50:37.168Z"
       },
       "taide-tiede": {
         "success": true,
@@ -4574,6 +4670,7 @@
                 "name": "Paahdettua perunaa",
                 "diets": [
                   "*",
+                  "A",
                   "G",
                   "ILM",
                   "L",
@@ -4728,12 +4825,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:51.535Z"
+        "fetchedAt": "2026-12-16T15:50:43.829Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:53.518Z"
+        "fetchedAt": "2026-12-16T15:50:46.217Z"
       },
       "belvedere": {
         "success": true,
@@ -4789,7 +4886,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:54.825Z"
+        "fetchedAt": "2026-12-16T15:50:47.446Z"
       },
       "tilia": {
         "success": true,
@@ -4856,7 +4953,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.289Z"
+        "fetchedAt": "2026-12-16T15:50:48.596Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -4915,7 +5012,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.913Z"
+        "fetchedAt": "2026-12-16T15:50:49.379Z"
       },
       "piato": {
         "success": true,
@@ -5004,17 +5101,6 @@
                 "isHeart": false
               },
               {
-                "name": "Maalaisranskalaisia",
-                "diets": [
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "isHeart": false
-              },
-              {
                 "name": "Satokauden kasviksia",
                 "diets": [
                   "G",
@@ -5039,7 +5125,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.270Z"
+        "fetchedAt": "2026-12-16T15:50:49.905Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -5250,7 +5336,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:57.152Z"
+        "fetchedAt": "2026-12-16T15:50:51.569Z"
       },
       "ylisto": {
         "success": true,
@@ -5274,12 +5360,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:58.040Z"
+        "fetchedAt": "2026-12-16T15:50:52.848Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:58.999Z"
+        "fetchedAt": "2026-12-16T15:50:54.586Z"
       },
       "salvia": {
         "success": true,
@@ -5376,7 +5462,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:01.706Z"
+        "fetchedAt": "2026-12-16T15:50:56.648Z"
       },
       "anna-kangas": {
         "success": true,
@@ -5401,7 +5487,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:04.272Z"
+        "fetchedAt": "2026-12-16T15:50:59.350Z"
       },
       "uno": {
         "success": true,
@@ -5473,7 +5559,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:06.065Z"
+        "fetchedAt": "2026-12-16T15:51:01.783Z"
       },
       "rentukka": {
         "success": true,
@@ -5656,8 +5742,7 @@
                 "diets": [
                   "A",
                   "L",
-                  "M",
-                  "Veg"
+                  "M"
                 ],
                 "allergens": [],
                 "isHeart": false
@@ -5668,8 +5753,7 @@
                   "A",
                   "G",
                   "L",
-                  "M",
-                  "Veg"
+                  "M"
                 ],
                 "allergens": [],
                 "isHeart": false
@@ -5679,16 +5763,15 @@
               "A",
               "L",
               "M",
-              "Veg",
               "G"
             ],
-            "isVegetarian": true,
-            "isVegan": true,
+            "isVegetarian": false,
+            "isVegan": false,
             "isGlutenFree": true,
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:07.584Z"
+        "fetchedAt": "2026-12-16T15:51:03.777Z"
       },
       "jamk-twist": {
         "success": true,
@@ -5808,7 +5891,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:09.457Z"
+        "fetchedAt": "2026-12-16T15:51:07.051Z"
       },
       "jamk-curve": {
         "success": true,
@@ -5938,7 +6021,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:13.069Z"
+        "fetchedAt": "2026-12-16T15:51:11.362Z"
       },
       "jamk-cube": {
         "success": true,
@@ -6052,7 +6135,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:16.214Z"
+        "fetchedAt": "2026-12-16T15:51:15.520Z"
       },
       "fiilu": {
         "success": true,
@@ -6236,7 +6319,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:18.338Z"
+        "fetchedAt": "2026-12-16T15:51:18.574Z"
       }
     },
     "2026-12-17": {
@@ -6345,12 +6428,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:42.944Z"
+        "fetchedAt": "2026-12-16T15:50:32.054Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:48.048Z"
+        "fetchedAt": "2026-12-16T15:50:38.290Z"
       },
       "taide-tiede": {
         "success": true,
@@ -6592,12 +6675,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:51.746Z"
+        "fetchedAt": "2026-12-16T15:50:44.049Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:53.711Z"
+        "fetchedAt": "2026-12-16T15:50:46.413Z"
       },
       "belvedere": {
         "success": true,
@@ -6653,7 +6736,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:54.825Z"
+        "fetchedAt": "2026-12-16T15:50:47.446Z"
       },
       "tilia": {
         "success": true,
@@ -6716,7 +6799,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.289Z"
+        "fetchedAt": "2026-12-16T15:50:48.596Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -6770,7 +6853,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.913Z"
+        "fetchedAt": "2026-12-16T15:50:49.379Z"
       },
       "piato": {
         "success": true,
@@ -6882,7 +6965,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.270Z"
+        "fetchedAt": "2026-12-16T15:50:49.905Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -7054,7 +7137,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:57.338Z"
+        "fetchedAt": "2026-12-16T15:50:51.821Z"
       },
       "ylisto": {
         "success": true,
@@ -7157,12 +7240,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:58.040Z"
+        "fetchedAt": "2026-12-16T15:50:52.848Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:59.181Z"
+        "fetchedAt": "2026-12-16T15:50:54.886Z"
       },
       "salvia": {
         "success": true,
@@ -7273,7 +7356,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:01.929Z"
+        "fetchedAt": "2026-12-16T15:50:56.863Z"
       },
       "anna-kangas": {
         "success": true,
@@ -7298,12 +7381,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:04.645Z"
+        "fetchedAt": "2026-12-16T15:50:59.845Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:06.232Z"
+        "fetchedAt": "2026-12-16T15:51:02.032Z"
       },
       "rentukka": {
         "success": true,
@@ -7514,7 +7597,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:07.584Z"
+        "fetchedAt": "2026-12-16T15:51:03.777Z"
       },
       "jamk-twist": {
         "success": true,
@@ -7641,7 +7724,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:09.913Z"
+        "fetchedAt": "2026-12-16T15:51:07.579Z"
       },
       "jamk-curve": {
         "success": true,
@@ -7780,7 +7863,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:13.551Z"
+        "fetchedAt": "2026-12-16T15:51:12.013Z"
       },
       "jamk-cube": {
         "success": true,
@@ -7893,77 +7976,32 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:16.584Z"
+        "fetchedAt": "2026-12-16T15:51:16.222Z"
       },
       "fiilu": {
         "success": true,
         "packages": [
           {
-            "id": "pkg-0",
-            "title": "Meidän keittiön pinaattiohukaisia",
+            "id": "pkg-1",
+            "title": "Härkis-pinaattilasagnettea ( *, A, ILM, L, M, Veg )",
             "price": "13,00€ / Op.3,10€",
             "meals": [
               {
-                "name": "Meidän keittiön pinaattiohukaisia",
-                "diets": [
-                  "*",
-                  "A",
-                  "ILM",
-                  "L"
-                ],
+                "name": "Härkis-pinaattilasagnettea ( *, A, ILM, L, M, Veg )",
+                "diets": [],
                 "allergens": [],
                 "recipeUrl": null,
-                "isClimate": true,
-                "isHeart": true,
-                "co2": null
-              },
-              {
-                "name": "Puolukkaa",
-                "diets": [
-                  "A",
-                  "G",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "co2": null
-              },
-              {
-                "name": "Persiljaperunoita",
-                "diets": [
-                  "*",
-                  "A",
-                  "G",
-                  "ILM",
-                  "L",
-                  "M",
-                  "Veg"
-                ],
-                "allergens": [],
-                "recipeUrl": null,
-                "isClimate": true,
-                "isHeart": true,
                 "co2": null
               }
             ],
-            "diets": [
-              "*",
-              "A",
-              "ILM",
-              "L",
-              "G",
-              "M",
-              "Veg"
-            ],
-            "isVegetarian": true,
-            "isVegan": true,
-            "isGlutenFree": true,
-            "isLactoseFree": true
+            "diets": [],
+            "isVegetarian": false,
+            "isVegan": false,
+            "isGlutenFree": false,
+            "isLactoseFree": false
           },
           {
-            "id": "pkg-1",
+            "id": "pkg-2",
             "title": "Rapeat kalapalat",
             "price": "13,00€ / Op.5,90€",
             "meals": [
@@ -8028,7 +8066,7 @@
             "isLactoseFree": true
           },
           {
-            "id": "pkg-2",
+            "id": "pkg-3",
             "title": "Possua viherpippuri-punaviinikastikkeessa",
             "price": "13,00€ / Op.3,10€",
             "meals": [
@@ -8079,7 +8117,7 @@
             "isLactoseFree": true
           },
           {
-            "id": "pkg-3",
+            "id": "pkg-4",
             "title": "Puolukka-kauraherkkua",
             "price": "3,10 €",
             "meals": [
@@ -8104,7 +8142,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:18.514Z"
+        "fetchedAt": "2026-12-16T15:51:19.519Z"
       }
     },
     "2026-12-18": {
@@ -8217,12 +8255,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:42.944Z"
+        "fetchedAt": "2026-12-16T15:50:32.054Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:48.917Z"
+        "fetchedAt": "2026-12-16T15:50:39.393Z"
       },
       "taide-tiede": {
         "success": true,
@@ -8432,12 +8470,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:51.925Z"
+        "fetchedAt": "2026-12-16T15:50:44.680Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:53.908Z"
+        "fetchedAt": "2026-12-16T15:50:46.666Z"
       },
       "belvedere": {
         "success": true,
@@ -8493,7 +8531,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:54.825Z"
+        "fetchedAt": "2026-12-16T15:50:47.446Z"
       },
       "tilia": {
         "success": true,
@@ -8585,7 +8623,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.289Z"
+        "fetchedAt": "2026-12-16T15:50:48.596Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -8640,7 +8678,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.913Z"
+        "fetchedAt": "2026-12-16T15:50:49.379Z"
       },
       "piato": {
         "success": true,
@@ -8769,7 +8807,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:56.270Z"
+        "fetchedAt": "2026-12-16T15:50:49.905Z"
       },
       "bistro-mattilanniemi": {
         "success": true,
@@ -8929,7 +8967,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:57.519Z"
+        "fetchedAt": "2026-12-16T15:50:52.122Z"
       },
       "ylisto": {
         "success": true,
@@ -9022,12 +9060,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:58.040Z"
+        "fetchedAt": "2026-12-16T15:50:52.848Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:59.349Z"
+        "fetchedAt": "2026-12-16T15:50:55.502Z"
       },
       "salvia": {
         "success": true,
@@ -9143,7 +9181,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:02.411Z"
+        "fetchedAt": "2026-12-16T15:50:57.083Z"
       },
       "anna-kangas": {
         "success": true,
@@ -9168,12 +9206,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:05.026Z"
+        "fetchedAt": "2026-12-16T15:51:00.567Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:06.690Z"
+        "fetchedAt": "2026-12-16T15:51:03.036Z"
       },
       "rentukka": {
         "success": true,
@@ -9346,7 +9384,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:07.584Z"
+        "fetchedAt": "2026-12-16T15:51:03.777Z"
       },
       "jamk-twist": {
         "success": true,
@@ -9495,7 +9533,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:10.445Z"
+        "fetchedAt": "2026-12-16T15:51:08.105Z"
       },
       "jamk-curve": {
         "success": true,
@@ -9654,7 +9692,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:14.013Z"
+        "fetchedAt": "2026-12-16T15:51:12.651Z"
       },
       "jamk-cube": {
         "success": true,
@@ -9698,7 +9736,7 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:17.017Z"
+        "fetchedAt": "2026-12-16T15:51:16.697Z"
       },
       "fiilu": {
         "success": true,
@@ -9891,39 +9929,39 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:18.698Z"
+        "fetchedAt": "2026-12-16T15:51:19.726Z"
       }
     },
     "2026-12-19": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:43.429Z"
+        "fetchedAt": "2026-12-16T15:50:32.304Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:49.766Z"
+        "fetchedAt": "2026-12-16T15:50:40.518Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:52.109Z"
+        "fetchedAt": "2026-12-16T15:50:44.996Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:54.392Z"
+        "fetchedAt": "2026-12-16T15:50:46.912Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:54.992Z"
+        "fetchedAt": "2026-12-16T15:50:47.720Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:55.489Z"
+        "fetchedAt": "2026-12-16T15:50:48.852Z"
       },
       "normaalikoulu": {
         "success": true,
@@ -9970,32 +10008,32 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:56:55.913Z"
+        "fetchedAt": "2026-12-16T15:50:49.379Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:56.413Z"
+        "fetchedAt": "2026-12-16T15:50:50.099Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:57.696Z"
+        "fetchedAt": "2026-12-16T15:50:52.409Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:58.213Z"
+        "fetchedAt": "2026-12-16T15:50:53.099Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:00.189Z"
+        "fetchedAt": "2026-12-16T15:50:55.742Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:02.583Z"
+        "fetchedAt": "2026-12-16T15:50:57.333Z"
       },
       "anna-kangas": {
         "success": true,
@@ -10020,17 +10058,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:05.491Z"
+        "fetchedAt": "2026-12-16T15:51:01.058Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:07.180Z"
+        "fetchedAt": "2026-12-16T15:51:03.239Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:07.767Z"
+        "fetchedAt": "2026-12-16T15:51:04.341Z"
       },
       "jamk-twist": {
         "success": true,
@@ -10071,6 +10109,13 @@
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": true
+              },
+              {
+                "name": "Pyydä vegaaninen henkilökunnalta",
+                "diets": [],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
               }
             ],
             "diets": [
@@ -10139,9 +10184,50 @@
             "isVegan": true,
             "isGlutenFree": true,
             "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Jauhelihalasagnettea",
+                "diets": [
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:10.912Z"
+        "fetchedAt": "2026-12-16T15:51:08.746Z"
       },
       "jamk-curve": {
         "success": true,
@@ -10262,7 +10348,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:14.562Z"
+        "fetchedAt": "2026-12-16T15:51:13.176Z"
       },
       "jamk-cube": {
         "success": true,
@@ -10389,74 +10475,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:17.340Z"
+        "fetchedAt": "2026-12-16T15:51:17.068Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:18.859Z"
+        "fetchedAt": "2026-12-16T15:51:19.970Z"
       }
     },
     "2026-12-20": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:43.575Z"
+        "fetchedAt": "2026-12-16T15:50:32.598Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:50.645Z"
+        "fetchedAt": "2026-12-16T15:50:41.588Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:52.309Z"
+        "fetchedAt": "2026-12-16T15:50:45.245Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:54.587Z"
+        "fetchedAt": "2026-12-16T15:50:47.157Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:55.164Z"
+        "fetchedAt": "2026-12-16T15:50:48.004Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:55.661Z"
+        "fetchedAt": "2026-12-16T15:50:49.097Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:56.063Z"
+        "fetchedAt": "2026-12-16T15:50:49.598Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:56.558Z"
+        "fetchedAt": "2026-12-16T15:50:50.340Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:57.877Z"
+        "fetchedAt": "2026-12-16T15:50:52.648Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:56:58.353Z"
+        "fetchedAt": "2026-12-16T15:50:53.694Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:01.198Z"
+        "fetchedAt": "2026-12-16T15:50:55.971Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:02.759Z"
+        "fetchedAt": "2026-12-16T15:50:57.600Z"
       },
       "anna-kangas": {
         "success": true,
@@ -10481,17 +10567,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:05.926Z"
+        "fetchedAt": "2026-12-16T15:51:01.569Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:07.348Z"
+        "fetchedAt": "2026-12-16T15:51:03.565Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:07.950Z"
+        "fetchedAt": "2026-12-16T15:51:04.589Z"
       },
       "jamk-twist": {
         "success": true,
@@ -10532,6 +10618,13 @@
                 "allergens": [],
                 "isClimate": false,
                 "isHeart": true
+              },
+              {
+                "name": "Pyydä vegaaninen henkilökunnalta",
+                "diets": [],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
               }
             ],
             "diets": [
@@ -10600,9 +10693,50 @@
             "isVegan": true,
             "isGlutenFree": true,
             "isLactoseFree": true
+          },
+          {
+            "id": "juvenes-pkg-3",
+            "title": "LOUNAS",
+            "price": "3,10 €",
+            "meals": [
+              {
+                "name": "Jauhelihalasagnettea",
+                "diets": [
+                  "L",
+                  "Mu",
+                  "*",
+                  "SIS.LUOMUA"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Lämmin kasvislisäke",
+                "diets": [
+                  "G",
+                  "VEG"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              }
+            ],
+            "diets": [
+              "L",
+              "Mu",
+              "*",
+              "SIS.LUOMUA",
+              "G",
+              "VEG"
+            ],
+            "isVegetarian": true,
+            "isVegan": true,
+            "isGlutenFree": true,
+            "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:11.388Z"
+        "fetchedAt": "2026-12-16T15:51:09.391Z"
       },
       "jamk-curve": {
         "success": true,
@@ -10723,7 +10857,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:15.047Z"
+        "fetchedAt": "2026-12-16T15:51:13.804Z"
       },
       "jamk-cube": {
         "success": true,
@@ -10850,12 +10984,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-16T00:57:17.707Z"
+        "fetchedAt": "2026-12-16T15:51:17.549Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-16T00:57:19.044Z"
+        "fetchedAt": "2026-12-16T15:51:20.220Z"
       }
     }
   }
