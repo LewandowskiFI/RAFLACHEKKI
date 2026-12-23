@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:27:30.086Z",
+  "updatedAt": "2026-12-23T12:01:14.311Z",
   "dates": [
     "2026-12-21",
     "2026-12-22",
@@ -568,12 +568,12 @@
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:31.591Z"
+        "fetchedAt": "2026-12-23T12:01:14.936Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:36.025Z"
+        "fetchedAt": "2026-12-23T12:01:18.607Z"
       },
       "taide-tiede": {
         "success": true,
@@ -788,52 +788,52 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:27:43.825Z"
+        "fetchedAt": "2026-12-23T12:01:26.596Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:45.552Z"
+        "fetchedAt": "2026-12-23T12:01:29.085Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:47.257Z"
+        "fetchedAt": "2026-12-23T12:01:30.777Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:49.289Z"
+        "fetchedAt": "2026-12-23T12:01:32.957Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:50.899Z"
+        "fetchedAt": "2026-12-23T12:01:34.724Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:53.956Z"
+        "fetchedAt": "2026-12-23T12:01:36.429Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:55.392Z"
+        "fetchedAt": "2026-12-23T12:01:37.841Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:57.477Z"
+        "fetchedAt": "2026-12-23T12:01:39.985Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:59.606Z"
+        "fetchedAt": "2026-12-23T12:01:42.306Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:01.044Z"
+        "fetchedAt": "2026-12-23T12:01:43.788Z"
       },
       "anna-kangas": {
         "success": true,
@@ -844,7 +844,7 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Cheddartäytteiset lihapyörykät",
+                "name": "Sinappista uunimakkaraa",
                 "diets": [
                   "G",
                   "L",
@@ -855,19 +855,7 @@
                 "isHeart": false
               },
               {
-                "name": "Pippuri-kermakastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Keitettyjä perunoita",
                 "diets": [
                   "G",
                   "M",
@@ -880,25 +868,25 @@
                 "isHeart": true
               },
               {
-                "name": "Hunajamausteisia uunijuureksia",
+                "name": "Lämmin ruusukaali, sipuli, paprikalisäke",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "*"
+                  "VEG"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
               "L",
               "Mu",
-              "*",
               "M",
-              "VEG"
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -911,9 +899,8 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kirjolohilohikiusausta",
+                "name": "Kalkkuna-pastapaistos",
                 "diets": [
-                  "G",
                   "L",
                   "Mu"
                 ],
@@ -923,13 +910,12 @@
               }
             ],
             "diets": [
-              "G",
               "L",
               "Mu"
             ],
             "isVegetarian": false,
             "isVegan": false,
-            "isGlutenFree": true,
+            "isGlutenFree": false,
             "isLactoseFree": true
           },
           {
@@ -938,36 +924,14 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Linssimureketta jouluisilla mausteilla",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Mango-soijajogurttikastiketta",
+                "name": "Mustajuurikeittoa",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
                   "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -976,10 +940,11 @@
             ],
             "diets": [
               "G",
-              "VEG",
               "M",
               "Mu",
-              "*"
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -1006,12 +971,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:03.656Z"
+        "fetchedAt": "2026-12-23T12:01:46.350Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:08.307Z"
+        "fetchedAt": "2026-12-23T12:01:51.531Z"
       },
       "rentukka": {
         "success": true,
@@ -1189,7 +1154,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:10.688Z"
+        "fetchedAt": "2026-12-23T12:01:53.025Z"
       },
       "jamk-twist": {
         "success": true,
@@ -1219,7 +1184,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -1231,19 +1209,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -1271,7 +1237,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -1285,10 +1250,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -1296,20 +1271,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -1335,11 +1297,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -1347,7 +1308,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:12.316Z"
+        "fetchedAt": "2026-12-23T12:01:54.449Z"
       },
       "jamk-curve": {
         "success": true,
@@ -1377,7 +1338,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -1389,19 +1363,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -1429,7 +1391,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -1443,10 +1404,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -1454,20 +1425,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -1493,11 +1451,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -1505,7 +1462,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:16.244Z"
+        "fetchedAt": "2026-12-23T12:01:56.922Z"
       },
       "jamk-cube": {
         "success": true,
@@ -1536,24 +1493,24 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:19.918Z"
+        "fetchedAt": "2026-12-23T12:01:59.680Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:22.094Z"
+        "fetchedAt": "2026-12-23T12:02:02.032Z"
       }
     },
     "2026-12-22": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:31.828Z"
+        "fetchedAt": "2026-12-23T12:01:15.160Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:37.306Z"
+        "fetchedAt": "2026-12-23T12:01:19.872Z"
       },
       "taide-tiede": {
         "success": true,
@@ -1781,52 +1738,52 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:27:44.024Z"
+        "fetchedAt": "2026-12-23T12:01:26.826Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:45.730Z"
+        "fetchedAt": "2026-12-23T12:01:29.299Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:47.457Z"
+        "fetchedAt": "2026-12-23T12:01:31.392Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:49.463Z"
+        "fetchedAt": "2026-12-23T12:01:33.181Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:51.070Z"
+        "fetchedAt": "2026-12-23T12:01:34.948Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:54.131Z"
+        "fetchedAt": "2026-12-23T12:01:36.638Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:55.586Z"
+        "fetchedAt": "2026-12-23T12:01:38.057Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:57.649Z"
+        "fetchedAt": "2026-12-23T12:01:40.426Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:59.806Z"
+        "fetchedAt": "2026-12-23T12:01:42.533Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:01.219Z"
+        "fetchedAt": "2026-12-23T12:01:44.210Z"
       },
       "anna-kangas": {
         "success": true,
@@ -1964,12 +1921,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:04.376Z"
+        "fetchedAt": "2026-12-23T12:01:47.225Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:08.487Z"
+        "fetchedAt": "2026-12-23T12:01:51.757Z"
       },
       "rentukka": {
         "success": true,
@@ -2109,7 +2066,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:10.688Z"
+        "fetchedAt": "2026-12-23T12:01:53.025Z"
       },
       "jamk-twist": {
         "success": true,
@@ -2263,7 +2220,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:12.843Z"
+        "fetchedAt": "2026-12-23T12:01:54.801Z"
       },
       "jamk-curve": {
         "success": true,
@@ -2417,7 +2374,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:16.770Z"
+        "fetchedAt": "2026-12-23T12:01:57.273Z"
       },
       "jamk-cube": {
         "success": true,
@@ -2448,24 +2405,24 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:20.247Z"
+        "fetchedAt": "2026-12-23T12:01:59.890Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:22.297Z"
+        "fetchedAt": "2026-12-23T12:02:02.252Z"
       }
     },
     "2026-12-23": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:32.016Z"
+        "fetchedAt": "2026-12-23T12:01:15.349Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:38.518Z"
+        "fetchedAt": "2026-12-23T12:01:21.125Z"
       },
       "taide-tiede": {
         "success": true,
@@ -2646,7 +2603,7 @@
                 "name": "Talon mokkapala",
                 "diets": [
                   "A",
-                  "VL"
+                  "L"
                 ],
                 "allergens": [],
                 "recipeUrl": null,
@@ -2655,7 +2612,7 @@
             ],
             "diets": [
               "A",
-              "VL"
+              "L"
             ],
             "isVegetarian": false,
             "isVegan": false,
@@ -2663,52 +2620,52 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:27:44.267Z"
+        "fetchedAt": "2026-12-23T12:01:27.017Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:45.926Z"
+        "fetchedAt": "2026-12-23T12:01:29.492Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:47.663Z"
+        "fetchedAt": "2026-12-23T12:01:31.583Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:49.675Z"
+        "fetchedAt": "2026-12-23T12:01:33.401Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:51.284Z"
+        "fetchedAt": "2026-12-23T12:01:35.117Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:54.323Z"
+        "fetchedAt": "2026-12-23T12:01:36.828Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:56.241Z"
+        "fetchedAt": "2026-12-23T12:01:38.245Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:57.856Z"
+        "fetchedAt": "2026-12-23T12:01:40.606Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:00.003Z"
+        "fetchedAt": "2026-12-23T12:01:42.721Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:01.884Z"
+        "fetchedAt": "2026-12-23T12:01:44.386Z"
       },
       "anna-kangas": {
         "success": true,
@@ -2733,17 +2690,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:05.078Z"
+        "fetchedAt": "2026-12-23T12:01:48.068Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:09.145Z"
+        "fetchedAt": "2026-12-23T12:01:51.955Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:10.890Z"
+        "fetchedAt": "2026-12-23T12:01:53.248Z"
       },
       "jamk-twist": {
         "success": true,
@@ -2773,7 +2730,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -2785,19 +2755,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -2825,7 +2783,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -2839,10 +2796,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -2850,20 +2817,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -2889,11 +2843,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -2901,7 +2854,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:13.389Z"
+        "fetchedAt": "2026-12-23T12:01:55.196Z"
       },
       "jamk-curve": {
         "success": true,
@@ -2931,7 +2884,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -2943,19 +2909,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -2983,7 +2937,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -2997,10 +2950,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -3008,20 +2971,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3047,11 +2997,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -3059,7 +3008,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:17.465Z"
+        "fetchedAt": "2026-12-23T12:01:57.671Z"
       },
       "jamk-cube": {
         "success": true,
@@ -3090,74 +3039,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:20.573Z"
+        "fetchedAt": "2026-12-23T12:02:00.226Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:22.496Z"
+        "fetchedAt": "2026-12-23T12:02:02.439Z"
       }
     },
     "2026-12-24": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:32.240Z"
+        "fetchedAt": "2026-12-23T12:01:15.557Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:39.756Z"
+        "fetchedAt": "2026-12-23T12:01:22.361Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:44.476Z"
+        "fetchedAt": "2026-12-23T12:01:27.243Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:46.172Z"
+        "fetchedAt": "2026-12-23T12:01:29.672Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:47.869Z"
+        "fetchedAt": "2026-12-23T12:01:31.795Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:49.886Z"
+        "fetchedAt": "2026-12-23T12:01:33.613Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:51.524Z"
+        "fetchedAt": "2026-12-23T12:01:35.329Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:54.558Z"
+        "fetchedAt": "2026-12-23T12:01:37.034Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:56.445Z"
+        "fetchedAt": "2026-12-23T12:01:38.452Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:58.035Z"
+        "fetchedAt": "2026-12-23T12:01:40.843Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:00.214Z"
+        "fetchedAt": "2026-12-23T12:01:42.944Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:02.093Z"
+        "fetchedAt": "2026-12-23T12:01:44.561Z"
       },
       "anna-kangas": {
         "success": true,
@@ -3182,17 +3131,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:05.806Z"
+        "fetchedAt": "2026-12-23T12:01:48.656Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:09.337Z"
+        "fetchedAt": "2026-12-23T12:01:52.172Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:11.256Z"
+        "fetchedAt": "2026-12-23T12:01:53.427Z"
       },
       "jamk-twist": {
         "success": true,
@@ -3222,7 +3171,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -3234,19 +3196,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3274,7 +3224,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -3288,10 +3237,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -3299,20 +3258,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3338,11 +3284,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -3350,7 +3295,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:14.094Z"
+        "fetchedAt": "2026-12-23T12:01:55.553Z"
       },
       "jamk-curve": {
         "success": true,
@@ -3380,7 +3325,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -3392,19 +3350,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3432,7 +3378,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -3446,10 +3391,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -3457,20 +3412,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3496,11 +3438,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -3508,7 +3449,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:17.991Z"
+        "fetchedAt": "2026-12-23T12:01:58.177Z"
       },
       "jamk-cube": {
         "success": true,
@@ -3539,74 +3480,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:20.899Z"
+        "fetchedAt": "2026-12-23T12:02:00.617Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:22.703Z"
+        "fetchedAt": "2026-12-23T12:02:02.605Z"
       }
     },
     "2026-12-25": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:32.870Z"
+        "fetchedAt": "2026-12-23T12:01:15.741Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:41.045Z"
+        "fetchedAt": "2026-12-23T12:01:23.649Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:44.716Z"
+        "fetchedAt": "2026-12-23T12:01:27.803Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:46.351Z"
+        "fetchedAt": "2026-12-23T12:01:29.899Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:48.086Z"
+        "fetchedAt": "2026-12-23T12:01:32.142Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:50.089Z"
+        "fetchedAt": "2026-12-23T12:01:33.832Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:51.733Z"
+        "fetchedAt": "2026-12-23T12:01:35.570Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:54.772Z"
+        "fetchedAt": "2026-12-23T12:01:37.215Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:56.671Z"
+        "fetchedAt": "2026-12-23T12:01:38.797Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:58.224Z"
+        "fetchedAt": "2026-12-23T12:01:41.432Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:00.420Z"
+        "fetchedAt": "2026-12-23T12:01:43.138Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:02.311Z"
+        "fetchedAt": "2026-12-23T12:01:44.927Z"
       },
       "anna-kangas": {
         "success": true,
@@ -3631,17 +3572,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:06.520Z"
+        "fetchedAt": "2026-12-23T12:01:49.516Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:09.565Z"
+        "fetchedAt": "2026-12-23T12:01:52.374Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:11.441Z"
+        "fetchedAt": "2026-12-23T12:01:53.616Z"
       },
       "jamk-twist": {
         "success": true,
@@ -3671,7 +3612,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -3683,19 +3637,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3723,7 +3665,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -3737,10 +3678,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -3748,20 +3699,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3787,11 +3725,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -3799,7 +3736,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:14.628Z"
+        "fetchedAt": "2026-12-23T12:01:55.949Z"
       },
       "jamk-curve": {
         "success": true,
@@ -3829,7 +3766,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -3841,19 +3791,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3881,7 +3819,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -3895,10 +3832,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -3906,20 +3853,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -3945,11 +3879,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -3957,7 +3890,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:18.519Z"
+        "fetchedAt": "2026-12-23T12:01:58.509Z"
       },
       "jamk-cube": {
         "success": true,
@@ -3988,74 +3921,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:21.224Z"
+        "fetchedAt": "2026-12-23T12:02:00.819Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:22.912Z"
+        "fetchedAt": "2026-12-23T12:02:02.881Z"
       }
     },
     "2026-12-26": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:33.048Z"
+        "fetchedAt": "2026-12-23T12:01:15.969Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:42.275Z"
+        "fetchedAt": "2026-12-23T12:01:24.960Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:44.932Z"
+        "fetchedAt": "2026-12-23T12:01:28.410Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:46.564Z"
+        "fetchedAt": "2026-12-23T12:01:30.107Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:48.726Z"
+        "fetchedAt": "2026-12-23T12:01:32.345Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:50.288Z"
+        "fetchedAt": "2026-12-23T12:01:34.048Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:51.941Z"
+        "fetchedAt": "2026-12-23T12:01:35.794Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:54.996Z"
+        "fetchedAt": "2026-12-23T12:01:37.440Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:56.891Z"
+        "fetchedAt": "2026-12-23T12:01:39.002Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:58.428Z"
+        "fetchedAt": "2026-12-23T12:01:41.618Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:00.623Z"
+        "fetchedAt": "2026-12-23T12:01:43.367Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:02.523Z"
+        "fetchedAt": "2026-12-23T12:01:45.154Z"
       },
       "anna-kangas": {
         "success": true,
@@ -4066,7 +3999,7 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Cheddartäytteiset lihapyörykät",
+                "name": "Sinappista uunimakkaraa",
                 "diets": [
                   "G",
                   "L",
@@ -4077,19 +4010,7 @@
                 "isHeart": false
               },
               {
-                "name": "Pippuri-kermakastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Keitettyjä perunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4102,25 +4023,25 @@
                 "isHeart": true
               },
               {
-                "name": "Hunajamausteisia uunijuureksia",
+                "name": "Lämmin ruusukaali, sipuli, paprikalisäke",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "*"
+                  "VEG"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
               "L",
               "Mu",
-              "*",
               "M",
-              "VEG"
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4133,9 +4054,8 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kirjolohilohikiusausta",
+                "name": "Kalkkuna-pastapaistos",
                 "diets": [
-                  "G",
                   "L",
                   "Mu"
                 ],
@@ -4145,13 +4065,12 @@
               }
             ],
             "diets": [
-              "G",
               "L",
               "Mu"
             ],
             "isVegetarian": false,
             "isVegan": false,
-            "isGlutenFree": true,
+            "isGlutenFree": false,
             "isLactoseFree": true
           },
           {
@@ -4160,36 +4079,14 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Linssimureketta jouluisilla mausteilla",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Mango-soijajogurttikastiketta",
+                "name": "Mustajuurikeittoa",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
                   "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -4198,10 +4095,11 @@
             ],
             "diets": [
               "G",
-              "VEG",
               "M",
               "Mu",
-              "*"
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4228,17 +4126,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:07.226Z"
+        "fetchedAt": "2026-12-23T12:01:50.224Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:09.798Z"
+        "fetchedAt": "2026-12-23T12:01:52.580Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:11.619Z"
+        "fetchedAt": "2026-12-23T12:01:53.819Z"
       },
       "jamk-twist": {
         "success": true,
@@ -4268,7 +4166,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -4280,19 +4191,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4320,7 +4219,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -4334,10 +4232,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -4345,20 +4253,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4384,11 +4279,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4396,7 +4290,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:15.171Z"
+        "fetchedAt": "2026-12-23T12:01:56.175Z"
       },
       "jamk-curve": {
         "success": true,
@@ -4426,7 +4320,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -4438,19 +4345,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4478,7 +4373,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -4492,10 +4386,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -4503,20 +4407,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4542,11 +4433,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4554,7 +4444,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:19.040Z"
+        "fetchedAt": "2026-12-23T12:01:58.930Z"
       },
       "jamk-cube": {
         "success": true,
@@ -4585,74 +4475,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:21.550Z"
+        "fetchedAt": "2026-12-23T12:02:01.214Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:23.115Z"
+        "fetchedAt": "2026-12-23T12:02:03.098Z"
       }
     },
     "2026-12-27": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:33.259Z"
+        "fetchedAt": "2026-12-23T12:01:16.147Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:43.515Z"
+        "fetchedAt": "2026-12-23T12:01:26.214Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:45.135Z"
+        "fetchedAt": "2026-12-23T12:01:28.636Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:46.840Z"
+        "fetchedAt": "2026-12-23T12:01:30.322Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:48.929Z"
+        "fetchedAt": "2026-12-23T12:01:32.559Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:50.468Z"
+        "fetchedAt": "2026-12-23T12:01:34.263Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:52.944Z"
+        "fetchedAt": "2026-12-23T12:01:36.000Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:55.180Z"
+        "fetchedAt": "2026-12-23T12:01:37.619Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:57.100Z"
+        "fetchedAt": "2026-12-23T12:01:39.574Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:27:58.647Z"
+        "fetchedAt": "2026-12-23T12:01:41.845Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:00.846Z"
+        "fetchedAt": "2026-12-23T12:01:43.580Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:02.733Z"
+        "fetchedAt": "2026-12-23T12:01:45.379Z"
       },
       "anna-kangas": {
         "success": true,
@@ -4663,7 +4553,7 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Cheddartäytteiset lihapyörykät",
+                "name": "Sinappista uunimakkaraa",
                 "diets": [
                   "G",
                   "L",
@@ -4674,19 +4564,7 @@
                 "isHeart": false
               },
               {
-                "name": "Pippuri-kermakastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Keitettyjä perunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4699,25 +4577,25 @@
                 "isHeart": true
               },
               {
-                "name": "Hunajamausteisia uunijuureksia",
+                "name": "Lämmin ruusukaali, sipuli, paprikalisäke",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
-                  "*"
+                  "VEG"
                 ],
                 "allergens": [],
                 "isClimate": false,
-                "isHeart": true
+                "isHeart": false
               }
             ],
             "diets": [
               "G",
               "L",
               "Mu",
-              "*",
               "M",
-              "VEG"
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4730,9 +4608,8 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kirjolohilohikiusausta",
+                "name": "Kalkkuna-pastapaistos",
                 "diets": [
-                  "G",
                   "L",
                   "Mu"
                 ],
@@ -4742,13 +4619,12 @@
               }
             ],
             "diets": [
-              "G",
               "L",
               "Mu"
             ],
             "isVegetarian": false,
             "isVegan": false,
-            "isGlutenFree": true,
+            "isGlutenFree": false,
             "isLactoseFree": true
           },
           {
@@ -4757,36 +4633,14 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Linssimureketta jouluisilla mausteilla",
-                "diets": [
-                  "G",
-                  "VEG"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": false
-              },
-              {
-                "name": "Mango-soijajogurttikastiketta",
+                "name": "Mustajuurikeittoa",
                 "diets": [
                   "G",
                   "M",
                   "Mu",
                   "VEG",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
-                "diets": [
-                  "G",
-                  "M",
-                  "Mu",
-                  "VEG",
-                  "*"
+                  "*",
+                  "SIS.LUOMUA"
                 ],
                 "allergens": [],
                 "isClimate": false,
@@ -4795,10 +4649,11 @@
             ],
             "diets": [
               "G",
-              "VEG",
               "M",
               "Mu",
-              "*"
+              "VEG",
+              "*",
+              "SIS.LUOMUA"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4825,17 +4680,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:07.926Z"
+        "fetchedAt": "2026-12-23T12:01:51.118Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:10.507Z"
+        "fetchedAt": "2026-12-23T12:01:52.799Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:11.792Z"
+        "fetchedAt": "2026-12-23T12:01:54.035Z"
       },
       "jamk-twist": {
         "success": true,
@@ -4865,7 +4720,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -4877,19 +4745,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4917,7 +4773,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -4931,10 +4786,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -4942,20 +4807,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -4981,11 +4833,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -4993,7 +4844,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:15.701Z"
+        "fetchedAt": "2026-12-23T12:01:56.532Z"
       },
       "jamk-curve": {
         "success": true,
@@ -5023,7 +4874,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Kasvis-jalapenonuggetteja",
+                "name": "Juures-voipapupyörykät",
+                "diets": [
+                  "G",
+                  "M",
+                  "Mu",
+                  "VEG",
+                  "*"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": true
+              },
+              {
+                "name": "Sweet chili-soijajogurttikastiketta",
                 "diets": [
                   "G",
                   "M",
@@ -5035,19 +4899,7 @@
                 "isHeart": false
               },
               {
-                "name": "Valkosipulikermaviilikastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -5075,7 +4927,6 @@
               "M",
               "Mu",
               "VEG",
-              "L",
               "*"
             ],
             "isVegetarian": true,
@@ -5089,10 +4940,20 @@
             "price": "3,10 €",
             "meals": [
               {
-                "name": "Broilerin paistileikettä",
+                "name": "Häränjauhelihapihvi",
                 "diets": [
                   "G",
-                  "M",
+                  "M"
+                ],
+                "allergens": [],
+                "isClimate": false,
+                "isHeart": false
+              },
+              {
+                "name": "Hunajaista yrtti-kermakastiketta",
+                "diets": [
+                  "G",
+                  "L",
                   "Mu"
                 ],
                 "allergens": [],
@@ -5100,20 +4961,7 @@
                 "isHeart": false
               },
               {
-                "name": "Curry-ananaskastiketta",
-                "diets": [
-                  "G",
-                  "L",
-                  "Mu",
-                  "*",
-                  "SIS.LUOMUA"
-                ],
-                "allergens": [],
-                "isClimate": false,
-                "isHeart": true
-              },
-              {
-                "name": "Paahdettuja perunoita",
+                "name": "Paahdettuja yrtti-valkosipuliperunoita",
                 "diets": [
                   "G",
                   "M",
@@ -5139,11 +4987,10 @@
             "diets": [
               "G",
               "M",
-              "Mu",
               "L",
-              "*",
-              "SIS.LUOMUA",
-              "VEG"
+              "Mu",
+              "VEG",
+              "*"
             ],
             "isVegetarian": true,
             "isVegan": true,
@@ -5151,7 +4998,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:19.586Z"
+        "fetchedAt": "2026-12-23T12:01:59.320Z"
       },
       "jamk-cube": {
         "success": true,
@@ -5182,12 +5029,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-22T12:28:21.884Z"
+        "fetchedAt": "2026-12-23T12:02:01.449Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-22T12:28:23.320Z"
+        "fetchedAt": "2026-12-23T12:02:03.305Z"
       }
     }
   }
