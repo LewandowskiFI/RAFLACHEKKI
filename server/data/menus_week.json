@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:10:22.180Z",
+  "updatedAt": "2026-12-25T11:58:16.357Z",
   "dates": [
     "2026-12-21",
     "2026-12-22",
@@ -568,12 +568,12 @@
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:22.753Z"
+        "fetchedAt": "2026-12-25T11:58:16.936Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:26.476Z"
+        "fetchedAt": "2026-12-25T11:58:21.317Z"
       },
       "taide-tiede": {
         "success": true,
@@ -788,52 +788,52 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:33.628Z"
+        "fetchedAt": "2026-12-25T11:58:29.088Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:35.489Z"
+        "fetchedAt": "2026-12-25T11:58:30.848Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:37.730Z"
+        "fetchedAt": "2026-12-25T11:58:32.636Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:40.111Z"
+        "fetchedAt": "2026-12-25T11:58:34.651Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:41.817Z"
+        "fetchedAt": "2026-12-25T11:58:36.297Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:43.457Z"
+        "fetchedAt": "2026-12-25T11:58:38.367Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:46.920Z"
+        "fetchedAt": "2026-12-25T11:58:39.821Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:48.778Z"
+        "fetchedAt": "2026-12-25T11:58:42.682Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:50.582Z"
+        "fetchedAt": "2026-12-25T11:58:44.276Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:52.508Z"
+        "fetchedAt": "2026-12-25T11:58:45.762Z"
       },
       "anna-kangas": {
         "success": true,
@@ -858,12 +858,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:55.004Z"
+        "fetchedAt": "2026-12-25T11:58:47.763Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:59.734Z"
+        "fetchedAt": "2026-12-25T11:58:52.636Z"
       },
       "rentukka": {
         "success": true,
@@ -1041,7 +1041,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:02.629Z"
+        "fetchedAt": "2026-12-25T11:58:54.106Z"
       },
       "jamk-twist": {
         "success": true,
@@ -1151,7 +1151,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:04.442Z"
+        "fetchedAt": "2026-12-25T11:58:55.600Z"
       },
       "jamk-curve": {
         "success": true,
@@ -1218,7 +1218,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:06.752Z"
+        "fetchedAt": "2026-12-25T11:58:57.987Z"
       },
       "jamk-cube": {
         "success": true,
@@ -1249,24 +1249,24 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:08.714Z"
+        "fetchedAt": "2026-12-25T11:59:00.600Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:10.614Z"
+        "fetchedAt": "2026-12-25T11:59:02.648Z"
       }
     },
     "2026-12-22": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:23.014Z"
+        "fetchedAt": "2026-12-25T11:58:17.186Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:27.627Z"
+        "fetchedAt": "2026-12-25T11:58:22.588Z"
       },
       "taide-tiede": {
         "success": true,
@@ -1494,52 +1494,52 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:33.932Z"
+        "fetchedAt": "2026-12-25T11:58:29.322Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:35.718Z"
+        "fetchedAt": "2026-12-25T11:58:31.077Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:37.943Z"
+        "fetchedAt": "2026-12-25T11:58:32.848Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:40.330Z"
+        "fetchedAt": "2026-12-25T11:58:34.849Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:42.043Z"
+        "fetchedAt": "2026-12-25T11:58:36.512Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:44.160Z"
+        "fetchedAt": "2026-12-25T11:58:38.583Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:47.230Z"
+        "fetchedAt": "2026-12-25T11:58:40.445Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:49.002Z"
+        "fetchedAt": "2026-12-25T11:58:42.897Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:50.801Z"
+        "fetchedAt": "2026-12-25T11:58:44.490Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:52.735Z"
+        "fetchedAt": "2026-12-25T11:58:45.938Z"
       },
       "anna-kangas": {
         "success": true,
@@ -1564,12 +1564,12 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:55.663Z"
+        "fetchedAt": "2026-12-25T11:58:48.446Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:59.947Z"
+        "fetchedAt": "2026-12-25T11:58:52.863Z"
       },
       "rentukka": {
         "success": true,
@@ -1709,7 +1709,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:02.629Z"
+        "fetchedAt": "2026-12-25T11:58:54.106Z"
       },
       "jamk-twist": {
         "success": true,
@@ -1819,7 +1819,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:04.973Z"
+        "fetchedAt": "2026-12-25T11:58:55.949Z"
       },
       "jamk-curve": {
         "success": true,
@@ -1886,7 +1886,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:06.946Z"
+        "fetchedAt": "2026-12-25T11:58:58.322Z"
       },
       "jamk-cube": {
         "success": true,
@@ -1917,24 +1917,24 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:08.902Z"
+        "fetchedAt": "2026-12-25T11:59:00.941Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:10.842Z"
+        "fetchedAt": "2026-12-25T11:59:02.859Z"
       }
     },
     "2026-12-23": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:23.220Z"
+        "fetchedAt": "2026-12-25T11:58:17.374Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:28.773Z"
+        "fetchedAt": "2026-12-25T11:58:23.829Z"
       },
       "taide-tiede": {
         "success": true,
@@ -2132,52 +2132,52 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:34.141Z"
+        "fetchedAt": "2026-12-25T11:58:29.564Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:35.949Z"
+        "fetchedAt": "2026-12-25T11:58:31.301Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:38.580Z"
+        "fetchedAt": "2026-12-25T11:58:33.061Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:40.542Z"
+        "fetchedAt": "2026-12-25T11:58:35.035Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:42.273Z"
+        "fetchedAt": "2026-12-25T11:58:36.726Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:44.364Z"
+        "fetchedAt": "2026-12-25T11:58:38.805Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:47.459Z"
+        "fetchedAt": "2026-12-25T11:58:40.626Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:49.231Z"
+        "fetchedAt": "2026-12-25T11:58:43.078Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:51.032Z"
+        "fetchedAt": "2026-12-25T11:58:44.753Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:52.957Z"
+        "fetchedAt": "2026-12-25T11:58:46.158Z"
       },
       "anna-kangas": {
         "success": true,
@@ -2202,17 +2202,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:56.320Z"
+        "fetchedAt": "2026-12-25T11:58:49.310Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:00.952Z"
+        "fetchedAt": "2026-12-25T11:58:53.094Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:02.822Z"
+        "fetchedAt": "2026-12-25T11:58:54.331Z"
       },
       "jamk-twist": {
         "success": true,
@@ -2322,7 +2322,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:05.288Z"
+        "fetchedAt": "2026-12-25T11:58:56.294Z"
       },
       "jamk-curve": {
         "success": true,
@@ -2389,7 +2389,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:07.263Z"
+        "fetchedAt": "2026-12-25T11:58:58.674Z"
       },
       "jamk-cube": {
         "success": true,
@@ -2420,74 +2420,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:09.088Z"
+        "fetchedAt": "2026-12-25T11:59:01.274Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:11.052Z"
+        "fetchedAt": "2026-12-25T11:59:03.050Z"
       }
     },
     "2026-12-24": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:23.450Z"
+        "fetchedAt": "2026-12-25T11:58:17.663Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:29.929Z"
+        "fetchedAt": "2026-12-25T11:58:25.067Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:34.331Z"
+        "fetchedAt": "2026-12-25T11:58:29.784Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:36.603Z"
+        "fetchedAt": "2026-12-25T11:58:31.516Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:38.772Z"
+        "fetchedAt": "2026-12-25T11:58:33.266Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:40.732Z"
+        "fetchedAt": "2026-12-25T11:58:35.257Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:42.469Z"
+        "fetchedAt": "2026-12-25T11:58:37.388Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:44.985Z"
+        "fetchedAt": "2026-12-25T11:58:39.025Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:47.647Z"
+        "fetchedAt": "2026-12-25T11:58:41.236Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:49.434Z"
+        "fetchedAt": "2026-12-25T11:58:43.294Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:51.671Z"
+        "fetchedAt": "2026-12-25T11:58:44.948Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:53.168Z"
+        "fetchedAt": "2026-12-25T11:58:46.339Z"
       },
       "anna-kangas": {
         "success": true,
@@ -2512,17 +2512,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:56.964Z"
+        "fetchedAt": "2026-12-25T11:58:50.030Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:01.146Z"
+        "fetchedAt": "2026-12-25T11:58:53.311Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:03.007Z"
+        "fetchedAt": "2026-12-25T11:58:54.509Z"
       },
       "jamk-twist": {
         "success": true,
@@ -2632,7 +2632,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:05.486Z"
+        "fetchedAt": "2026-12-25T11:58:56.626Z"
       },
       "jamk-curve": {
         "success": true,
@@ -2699,7 +2699,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:07.458Z"
+        "fetchedAt": "2026-12-25T11:58:59.016Z"
       },
       "jamk-cube": {
         "success": true,
@@ -2730,74 +2730,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:09.399Z"
+        "fetchedAt": "2026-12-25T11:59:01.612Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:11.259Z"
+        "fetchedAt": "2026-12-25T11:59:03.255Z"
       }
     },
     "2026-12-25": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:23.716Z"
+        "fetchedAt": "2026-12-25T11:58:17.848Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:31.084Z"
+        "fetchedAt": "2026-12-25T11:58:26.332Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:34.559Z"
+        "fetchedAt": "2026-12-25T11:58:29.984Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:36.827Z"
+        "fetchedAt": "2026-12-25T11:58:31.724Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:38.998Z"
+        "fetchedAt": "2026-12-25T11:58:33.446Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:40.959Z"
+        "fetchedAt": "2026-12-25T11:58:35.438Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:42.661Z"
+        "fetchedAt": "2026-12-25T11:58:37.559Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:45.191Z"
+        "fetchedAt": "2026-12-25T11:58:39.194Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:47.876Z"
+        "fetchedAt": "2026-12-25T11:58:41.425Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:49.664Z"
+        "fetchedAt": "2026-12-25T11:58:43.476Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:51.883Z"
+        "fetchedAt": "2026-12-25T11:58:45.130Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:53.397Z"
+        "fetchedAt": "2026-12-25T11:58:46.523Z"
       },
       "anna-kangas": {
         "success": true,
@@ -2822,17 +2822,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:57.639Z"
+        "fetchedAt": "2026-12-25T11:58:50.748Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:01.964Z"
+        "fetchedAt": "2026-12-25T11:58:53.491Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:03.296Z"
+        "fetchedAt": "2026-12-25T11:58:54.691Z"
       },
       "jamk-twist": {
         "success": true,
@@ -2942,7 +2942,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:05.804Z"
+        "fetchedAt": "2026-12-25T11:58:56.969Z"
       },
       "jamk-curve": {
         "success": true,
@@ -3009,7 +3009,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:07.777Z"
+        "fetchedAt": "2026-12-25T11:58:59.573Z"
       },
       "jamk-cube": {
         "success": true,
@@ -3040,74 +3040,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:09.701Z"
+        "fetchedAt": "2026-12-25T11:59:01.934Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:11.476Z"
+        "fetchedAt": "2026-12-25T11:59:03.436Z"
       }
     },
     "2026-12-26": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:23.916Z"
+        "fetchedAt": "2026-12-25T11:58:18.042Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:32.235Z"
+        "fetchedAt": "2026-12-25T11:58:27.570Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:34.809Z"
+        "fetchedAt": "2026-12-25T11:58:30.187Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:37.045Z"
+        "fetchedAt": "2026-12-25T11:58:32.001Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:39.194Z"
+        "fetchedAt": "2026-12-25T11:58:34.039Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:41.163Z"
+        "fetchedAt": "2026-12-25T11:58:35.655Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:42.862Z"
+        "fetchedAt": "2026-12-25T11:58:37.772Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:46.464Z"
+        "fetchedAt": "2026-12-25T11:58:39.408Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:48.104Z"
+        "fetchedAt": "2026-12-25T11:58:42.022Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:49.892Z"
+        "fetchedAt": "2026-12-25T11:58:43.661Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:52.098Z"
+        "fetchedAt": "2026-12-25T11:58:45.345Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:53.624Z"
+        "fetchedAt": "2026-12-25T11:58:46.746Z"
       },
       "anna-kangas": {
         "success": true,
@@ -3132,17 +3132,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:58.553Z"
+        "fetchedAt": "2026-12-25T11:58:51.427Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:02.154Z"
+        "fetchedAt": "2026-12-25T11:58:53.716Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:03.529Z"
+        "fetchedAt": "2026-12-25T11:58:54.909Z"
       },
       "jamk-twist": {
         "success": true,
@@ -3252,7 +3252,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:06.121Z"
+        "fetchedAt": "2026-12-25T11:58:57.321Z"
       },
       "jamk-curve": {
         "success": true,
@@ -3319,7 +3319,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:08.093Z"
+        "fetchedAt": "2026-12-25T11:58:59.900Z"
       },
       "jamk-cube": {
         "success": true,
@@ -3350,74 +3350,74 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:10.003Z"
+        "fetchedAt": "2026-12-25T11:59:02.260Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:11.702Z"
+        "fetchedAt": "2026-12-25T11:59:03.656Z"
       }
     },
     "2026-12-27": {
       "lozzi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:24.178Z"
+        "fetchedAt": "2026-12-25T11:58:18.996Z"
       },
       "ilokivi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:33.379Z"
+        "fetchedAt": "2026-12-25T11:58:28.833Z"
       },
       "taide-tiede": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:35.028Z"
+        "fetchedAt": "2026-12-25T11:58:30.409Z"
       },
       "syke": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:37.284Z"
+        "fetchedAt": "2026-12-25T11:58:32.216Z"
       },
       "belvedere": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:39.399Z"
+        "fetchedAt": "2026-12-25T11:58:34.250Z"
       },
       "tilia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:41.385Z"
+        "fetchedAt": "2026-12-25T11:58:35.874Z"
       },
       "normaalikoulu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:43.062Z"
+        "fetchedAt": "2026-12-25T11:58:37.977Z"
       },
       "piato": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:46.694Z"
+        "fetchedAt": "2026-12-25T11:58:39.624Z"
       },
       "bistro-mattilanniemi": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:48.326Z"
+        "fetchedAt": "2026-12-25T11:58:42.226Z"
       },
       "ylisto": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:50.122Z"
+        "fetchedAt": "2026-12-25T11:58:43.875Z"
       },
       "kvarkki": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:52.306Z"
+        "fetchedAt": "2026-12-25T11:58:45.552Z"
       },
       "salvia": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:10:54.244Z"
+        "fetchedAt": "2026-12-25T11:58:46.949Z"
       },
       "anna-kangas": {
         "success": true,
@@ -3442,17 +3442,17 @@
             "isLactoseFree": false
           }
         ],
-        "fetchedAt": "2026-12-24T12:10:59.209Z"
+        "fetchedAt": "2026-12-25T11:58:52.171Z"
       },
       "uno": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:02.380Z"
+        "fetchedAt": "2026-12-25T11:58:53.935Z"
       },
       "rentukka": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:03.762Z"
+        "fetchedAt": "2026-12-25T11:58:55.083Z"
       },
       "jamk-twist": {
         "success": true,
@@ -3562,7 +3562,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:06.439Z"
+        "fetchedAt": "2026-12-25T11:58:57.667Z"
       },
       "jamk-curve": {
         "success": true,
@@ -3629,7 +3629,7 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:08.406Z"
+        "fetchedAt": "2026-12-25T11:59:00.253Z"
       },
       "jamk-cube": {
         "success": true,
@@ -3660,12 +3660,12 @@
             "isLactoseFree": true
           }
         ],
-        "fetchedAt": "2026-12-24T12:11:10.306Z"
+        "fetchedAt": "2026-12-25T11:59:02.461Z"
       },
       "fiilu": {
         "success": false,
         "packages": [],
-        "fetchedAt": "2026-12-24T12:11:11.936Z"
+        "fetchedAt": "2026-12-25T11:59:03.864Z"
       }
     }
   }
